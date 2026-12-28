@@ -1,4 +1,14 @@
-<footer class="footer">
-  <h2 class="footer-brand">GYM</h2>
-  <p class="footer-copy">&copy; {{ currentYear }} All Rights Reserved.</p>
+<footer class="footer container">
+  <nav class="links" aria-label="Footer">
+    <a routerLink="/" fragment="exercises">Exercises</a>
+    <a routerLink="/coach">Form coach</a>
+    <a routerLink="/plan">Week plan</a>
+    <a routerLink="/schedule">Schedule</a>
+  </nav>
+  <p class="copy">
+    Built by
+    <a href="https://adityadangi-portfolio.netlify.app/" target="_blank" rel="noopener">Aditya Singh Dangi</a>,
+    {{ currentYear }}. Exercise data based on the
+    <a href="https://github.com/yuhonas/free-exercise-db" target="_blank" rel="noopener">Free Exercise DB</a>. General fitness information, not medical advice.
+  </p>
 </footer>

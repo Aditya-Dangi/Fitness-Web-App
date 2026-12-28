@@ -1,19 +1,21 @@
-<div class="exercise-detail-page">
-  <!-- Loading -->
-  <app-loader *ngIf="loading"></app-loader>
-
-  <!-- Error -->
-  <div class="error-state" role="alert" *ngIf="!loading && error">
-    <mat-icon aria-hidden="true">error_outline</mat-icon>
-    <p>{{ error }}</p>
-    <a routerLink="/" mat-raised-button color="warn">Back to Home</a>
+<div class="container page">
+  <div class="state" role="status" *ngIf="!exercise && !error">
+    <span class="sr-only">Loading the exercise</span>
+    <span class="block wide"></span>
+    <span class="block"></span>
   </div>
 
-  <!-- Content -->
-  <ng-container *ngIf="!loading && !error && exercise">
+  <div class="error" role="alert" *ngIf="error">
+    <h1>Exercise not available</h1>
+    <p class="lead">{{ error }}</p>
+    <a routerLink="/" fragment="exercises" class="btn btn-primary">Back to exercises</a>
+  </div>
+
+  <ng-container *ngIf="exercise">
     <app-detail-info [exercise]="exercise"></app-detail-info>
-    <app-exercise-videos [videos]="videos" [exerciseName]="exercise.name"></app-exercise-videos>
+    <app-exercise-videos [videos]="exercise.videos.slice(1)"></app-exercise-videos>
     <app-similar-exercises
+      [exercise]="exercise"
       [targetExercises]="targetExercises"
       [equipmentExercises]="equipmentExercises"
     ></app-similar-exercises>

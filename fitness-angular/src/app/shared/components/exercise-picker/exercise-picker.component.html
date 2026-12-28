@@ -1,0 +1,26 @@
+<label [attr.for]="inputId">{{ label }}</label>
+<input
+  [id]="inputId"
+  class="field"
+  type="search"
+  autocomplete="off"
+  placeholder="Try “chest dumbbell” or “leg press”"
+  #query
+  (input)="search(query.value)"
+/>
+<ul *ngIf="results as list">
+  <li *ngFor="let exercise of list.slice(0, limit); trackBy: trackById">
+    <button type="button" (click)="choose(exercise)">
+      <app-exercise-figure [exercise]="exercise"></app-exercise-figure>
+      <span>
+        <strong>{{ exercise.name }}</strong>
+        {{ muscleLabel(exercise.target) }}, {{ exercise.equipment }}
+      </span>
+      <app-icon name="plus"></app-icon>
+    </button>
+  </li>
+  <li *ngIf="list.length > limit">
+    <button type="button" class="more" (click)="more()">Show more of {{ list.length }}</button>
+  </li>
+  <li class="none" *ngIf="!list.length">No exercise matches. Try a muscle or a simpler name.</li>
+</ul>

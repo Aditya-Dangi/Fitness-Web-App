@@ -1,0 +1,103 @@
+<div class="container page">
+  <header>
+    <h1>Your month</h1>
+    <p class="lead">Fill the month in one go, then change any day. Drag a workout to move it.</p>
+  </header>
+
+  <div class="adding" role="status" *ngIf="adding">
+    <p>Choose a day for <strong>{{ adding.name }}</strong>.</p>
+    <button type="button" class="btn" (click)="adding = null">Cancel</button>
+  </div>
+
+  <div class="layout">
+    <section class="calendar" aria-labelledby="month-title">
+      <div class="bar">
+        <h2 id="month-title" aria-live="polite">{{ month }}</h2>
+        <div class="turn">
+          <button type="button" class="btn btn-icon" (click)="step(-1)" aria-label="Previous month">
+            <app-icon name="left"></app-icon>
+          </button>
+          <button type="button" class="btn" (click)="go(today); showMonthOf(today)">Today</button>
+          <button type="button" class="btn btn-icon" (click)="step(1)" aria-label="Next month">
+            <app-icon name="right"></app-icon>
+          </button>
+        </div>
+        <button type="button" class="btn btn-primary fill" (click)="openFill()">
+          <app-icon name="calendar"></app-icon> Fill the month
+        </button>
+      </div>
+
+      <ol class="names" aria-hidden="true">
+        <li *ngFor="let name of weekdays">{{ name }}</li>
+      </ol>
+      <ol class="days" [class.choosing]="adding">
+        <li *ngFor="let blank of blanks" class="blank" aria-hidden="true"></li>
+        <li
+          *ngFor="let cell of cells; trackBy: trackByDay"
+          [class.today]="cell.day === today"
+          [class.past]="cell.day < today"
+          [class.selected]="cell.day === selected"
+          [class.over]="cell.day === over && over !== dragged"
+          [class.dragged]="cell.day === dragged"
+          (dragover)="dragOver($event, cell.day)"
+          (drop)="drop($event, cell.day)"
+        >
+          <button
+            type="button"
+            [attr.aria-label]="cell.label"
+            [attr.aria-pressed]="cell.day === selected"
+            [attr.aria-current]="cell.day === today ? 'date' : null"
+            (click)="choose(cell.day)"
+          ></button>
+          <span class="date" aria-hidden="true">{{ cell.date }}</span>
+          <div
+            *ngIf="cell.workout as workout"
+            class="workout"
+            [class.done]="cell.done"
+            [class.next]="cell.day === next"
+            aria-hidden="true"
+            draggable="true"
+            (click)="choose(cell.day)"
+            (dragstart)="startDrag($event, cell.day)"
+            (dragend)="endDrag()"
+          >
+            <span class="name">{{ workout.name }}</span>
+            <span class="time"><app-icon *ngIf="cell.done" name="check"></app-icon>{{ cell.time }}</span>
+          </div>
+        </li>
+      </ol>
+
+      <div class="foot">
+        <p role="status">
+          <ng-container *ngIf="planned; else none">
+            {{ finished }} of {{ planned }} {{ planned === 1 ? 'workout' : 'workouts' }} done this month
+          </ng-container>
+          <ng-template #none>Nothing planned this month yet.</ng-template>
+        </p>
+        <div class="tools" *ngIf="upcoming.length">
+          <button type="button" class="text" (click)="download()">Add to my phone’s calendar</button>
+          <button type="button" class="text" (click)="clearRest()">Clear what’s left</button>
+        </div>
+      </div>
+      <p class="hint">
+        The calendar file works with Google, Apple and Outlook calendars, and reminds you 30 minutes before each
+        workout. Your schedule is saved in this browser.
+        <a routerLink="/plan">Want a plan written for your goal?</a>
+      </p>
+    </section>
+
+    <app-day-editor
+      id="day"
+      [day]="selected"
+      [workout]="(scheduleService.schedule$ | async)?.[selected] ?? null"
+      (go)="go($event)"
+    ></app-day-editor>
+  </div>
+</div>
+
+<app-fill-month [month]="cells[0].day" (filled)="go($event)"></app-fill-month>
+
+<div class="undo" role="status" *ngIf="scheduleService.undo$ | async as message">
+  <span>{{ message }}</span>
+  <button type="button" class="btn" (click)="scheduleService.undo()">Undo</button>
+</div>

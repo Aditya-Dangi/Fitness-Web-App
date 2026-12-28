@@ -1,0 +1,337 @@
+.page {
+  padding-top: var(--space-7);
+}
+
+h1 {
+  font-size: clamp(2.9rem, 1.4rem + 5.4vw, 6.2rem);
+  font-weight: 750;
+  line-height: 0.96;
+  letter-spacing: -0.045em;
+}
+
+.lead {
+  margin-top: var(--space-4);
+}
+
+.adding {
+  position: sticky;
+  top: calc(var(--header-height) + 8px);
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+  padding: 12px 12px 12px 20px;
+  border-radius: var(--radius-md);
+  background: var(--text-color);
+  color: var(--surface-color);
+
+  .btn {
+    border-color: currentColor;
+    color: inherit;
+  }
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(340px, 1fr);
+  gap: var(--space-7);
+  align-items: start;
+  margin-top: var(--space-7);
+}
+
+// Stays in view beside a long workout, where the whole month fits the screen.
+@media (min-width: 1021px) and (min-height: 860px) {
+  .calendar {
+    position: sticky;
+    top: calc(var(--header-height) + 16px);
+  }
+}
+
+app-day-editor {
+  scroll-margin-top: calc(var(--header-height) + 16px);
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-5);
+
+  h2 {
+    font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.4rem);
+  }
+}
+
+.turn {
+  display: flex;
+  align-items: center;
+
+  .btn {
+    min-height: 44px;
+    border-color: transparent;
+
+    &:hover {
+      border-color: var(--border-color);
+    }
+  }
+}
+
+.fill {
+  margin-left: auto;
+}
+
+ol {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.names {
+  margin-block: var(--space-5) var(--space-2);
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+
+  li {
+    padding-left: 10px;
+  }
+}
+
+.days li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: clamp(84px, 9.4vw, 128px);
+  padding: 8px;
+  border-radius: var(--radius-sm);
+  background: var(--card-bg);
+  box-shadow: inset 0 0 0 1px var(--border-color);
+  transition: box-shadow 0.2s, transform 0.3s var(--ease-out), opacity 0.2s;
+
+  &:hover {
+    box-shadow: inset 0 0 0 1px var(--text-secondary);
+  }
+
+  &.blank {
+    background: none;
+    box-shadow: none;
+  }
+
+  &.past {
+    background: transparent;
+  }
+
+  &.selected {
+    box-shadow: inset 0 0 0 2px var(--text-color);
+  }
+
+  &.over {
+    box-shadow: inset 0 0 0 3px var(--primary);
+    transform: scale(1.03);
+  }
+
+  &.dragged {
+    opacity: 0.45;
+  }
+
+  // Covers the cell, so the whole day can be pressed.
+  > button {
+    position: absolute;
+    inset: 0;
+    padding: 0;
+    border: 0;
+    border-radius: inherit;
+    background: none;
+  }
+}
+
+.choosing li:not(.blank):hover {
+  box-shadow: inset 0 0 0 3px var(--primary);
+}
+
+.date {
+  align-self: flex-start;
+  min-width: 26px;
+  padding-inline: 2px;
+  font-weight: 640;
+  line-height: 26px;
+  pointer-events: none;
+
+  .past & {
+    color: var(--text-secondary);
+    font-weight: 500;
+  }
+
+  .today & {
+    border-radius: var(--radius-sm);
+    background: var(--text-color);
+    color: var(--surface-color);
+    text-align: center;
+  }
+}
+
+.workout {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: 6px;
+  padding: 6px 8px;
+  border-radius: 3px;
+  background: var(--border-color);
+  color: var(--text-color);
+  font-size: 0.875rem;
+  line-height: 1.2;
+  cursor: grab;
+
+  &.next {
+    background: var(--primary);
+    color: var(--on-primary);
+  }
+
+  // Missed.
+  .past &:not(.done) {
+    opacity: 0.6;
+  }
+
+  &.done {
+    background: var(--good);
+    color: var(--surface-color);
+  }
+
+  .name {
+    display: -webkit-box;
+    overflow: hidden;
+    font-weight: 660;
+    overflow-wrap: anywhere;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  .time {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+}
+
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-5);
+  margin-top: var(--space-5);
+  font-weight: 600;
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+}
+
+.text {
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--text-secondary);
+  text-underline-offset: 4px;
+
+  &:hover {
+    color: var(--primary-text);
+  }
+}
+
+.hint {
+  margin-top: var(--space-3);
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+
+  a {
+    color: var(--text-color);
+    text-underline-offset: 3px;
+  }
+}
+
+.undo {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  z-index: 900;
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  padding: 10px 10px 10px 20px;
+  border-radius: var(--radius-md);
+  background: var(--text-color);
+  color: var(--surface-color);
+  font-weight: 560;
+  translate: -50%;
+  animation: rise 0.35s var(--ease-out);
+
+  .btn {
+    border-color: currentColor;
+    color: inherit;
+  }
+}
+
+@media (max-width: 1020px) {
+  .layout {
+    display: block;
+  }
+
+  app-day-editor {
+    margin-top: var(--space-7);
+  }
+}
+
+@media (max-width: 620px) {
+  .page {
+    padding-top: var(--space-6);
+  }
+
+  .turn {
+    margin-left: auto;
+  }
+
+  .fill {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  ol {
+    gap: 4px;
+  }
+
+  .names li {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .days li {
+    min-height: 62px;
+    padding: 5px;
+  }
+
+  // Only the colour fits here; the day's details are in the editor below.
+  .workout {
+    flex: none;
+    height: 14px;
+    margin-top: auto;
+    padding: 0;
+
+    .name,
+    .time {
+      display: none;
+    }
+  }
+}

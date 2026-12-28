@@ -1,0 +1,40 @@
+:host {
+  display: block;
+  margin-top: var(--section);
+}
+
+h2 {
+  font-size: clamp(2.6rem, 1rem + 6.4vw, 6.4rem);
+  line-height: 0.96;
+  letter-spacing: -0.04em;
+}
+
+form {
+  display: flex;
+  gap: var(--space-2);
+  max-width: 920px;
+  margin-block: var(--space-6) var(--space-4);
+
+  .field {
+    min-height: 68px;
+    font-size: 1.1875rem;
+  }
+
+  .btn {
+    min-height: 68px;
+    padding-inline: 28px;
+  }
+}
+
+.chip {
+  max-width: 100%;
+  padding-block: 8px;
+  text-align: left;
+  white-space: normal;
+}
+
+@media (max-width: 640px) {
+  form {
+    flex-direction: column;
+  }
+}

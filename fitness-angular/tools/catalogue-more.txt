@@ -1,0 +1,742 @@
+# The rest of Free Exercise DB. "## equipment[:what the figure holds]" starts a group.
+# Free Exercise DB name | our name, if different | move[:what the figure holds], or - when the figure cannot perform it
+# "x" in front leaves out an exercise that catalogue.txt already has under another name.
+
+## band
+Band Good Morning (Pull Through) | Band pull-through good morning | pull-through
+Hip Lift with Band | Banded hip lift | bridge
+Back Flyes - With Bands | Band reverse fly | pull-apart
+Band Skull Crusher | | lying-cable-extension
+Bench Press - With Bands | Band bench press | bench-press
+Hip Extension with Bands | Band hip extension | cable-kickback
+Hip Flexion with Band | Band hip flexion | knee-drive
+Speed Band Overhead Triceps | Band overhead triceps extension | cable-overhead-extension
+Band Assisted Pull-Up | Band-assisted pull-up | pull-up
+Seated Band Hamstring Curl | | band-leg-curl
+Squat with Bands | Banded barbell squat | squat:barbell
+
+## barbell
+Clean Deadlift | | deadlift
+Clean Pull | | high-pull
+Clean Shrug | | barbell-shrug
+Clean and Jerk | | clean-and-press
+Clean from Blocks | | clean
+Frankenstein Squat | | front-squat
+Hang Clean | | hang-clean
+Hang Clean - Below the Knees | Hang clean below the knees | hang-clean
+Hang Snatch | | hang-snatch
+Hang Snatch - Below Knees | Hang snatch below the knees | hang-snatch
+Heaving Snatch Balance | | snatch-balance
+Jerk Balance | | split-jerk
+Jerk Dip Squat | | dip-and-drive
+Kneeling Jump Squat | | kneeling-jump
+Muscle Snatch | | snatch
+Olympic Squat | | squat
+Power Clean from Blocks | | hang-clean
+Power Jerk | | push-press
+Power Snatch from Blocks | | hang-snatch
+Push Press - Behind the Neck | Push press behind the neck | push-press
+Rack Delivery | | -
+Romanian Deadlift from Deficit | Deficit Romanian deadlift | hinge
+Snatch Balance | | snatch-balance
+Snatch Deadlift | | deadlift
+Snatch Shrug | | barbell-shrug
+Snatch from Blocks | | snatch
+Split Clean | | split-clean
+Split Jerk | | split-jerk
+Split Snatch | | split-snatch
+Wide Stance Stiff Legs | Wide-stance stiff-leg deadlift | hinge
+Barbell Glute Bridge | | hip-thrust
+Bench Press - Powerlifting | Powerlifting bench press | bench-press
+Bench Press with Chains | | bench-press
+Board Press | | close-bench-press
+Box Squat with Bands | | box-squat
+Deadlift with Bands | | deadlift
+Deadlift with Chains | | deadlift
+Deficit Deadlift | | deadlift
+Floor Press with Chains | | floor-press
+Good Morning off Pins | | good-morning
+Hanging Bar Good Morning | | good-morning
+Kneeling Squat | | kneeling-squat
+Pin Presses | Pin press | bench-press
+Rack Pull with Bands | | rack-pull
+Rack Pulls | Rack pull | rack-pull
+Reverse Band Bench Press | | bench-press
+Reverse Band Box Squat | | box-squat
+Reverse Band Deadlift | | deadlift
+Reverse Band Power Squat | | squat
+Reverse Band Sumo Deadlift | | sumo-deadlift
+Seated Good Mornings | Seated good morning | seated-good-morning
+Speed Box Squat | | box-squat
+Squat with Chains | Barbell squat with chains | squat
+Sumo Deadlift with Bands | | sumo-deadlift
+Sumo Deadlift with Chains | | sumo-deadlift
+Anti-Gravity Press | | -
+Barbell Curls Lying Against An Incline | Prone incline barbell curl | prone-incline-curl
+Barbell Full Squat | | squat
+Barbell Guillotine Bench Press | Guillotine press | bench-press
+Barbell Hack Squat | | -
+Barbell Incline Shoulder Raise | | -
+Barbell Rear Delt Row | | row
+Barbell Rollout from Bench | | rollout
+x Barbell Shoulder Press
+Barbell Shrug Behind The Back | Behind-the-back barbell shrug | behind-back-shrug
+Barbell Side Bend | | barbell-side-bend
+Barbell Side Split Squat | | barbell-side-lunge
+Barbell Squat To A Bench | Barbell bench squat | box-squat
+Barbell Step Ups | Barbell step-up | barbell-step-up
+Barbell Walking Lunge | | barbell-lunge
+Bent-Arm Barbell Pullover | | barbell-pullover
+Bent Over One-Arm Long Bar Row | One-arm T-bar row | one-arm-landmine-row
+Bent Over Two-Arm Long Bar Row | Landmine T-bar row | landmine-row
+Box Squat with Chains | | box-squat
+Bradford/Rocky Presses | Seated Bradford press | seated-press
+Close-Grip Standing Barbell Curl | Close-grip barbell curl | curl
+Drag Curl | Barbell drag curl | curl
+Elevated Back Lunge | | barbell-lunge
+Finger Curls | Barbell finger curl | -
+Front Barbell Squat To A Bench | Front squat to a bench | front-squat
+Front Raise And Pullover | | barbell-pullover
+Front Squat (Clean Grip) | Clean-grip front squat | front-squat
+Incline Bench Pull | Incline barbell row | chest-supported-row
+JM Press | | close-bench-press
+Jefferson Squats | Jefferson squat | -
+Landmine 180's | Landmine 180 | landmine-twist
+Landmine Linear Jammer | Landmine press | landmine-press
+Lying Cambered Barbell Row | Seal row | seal-row
+Lying Close-Grip Barbell Triceps Extension Behind The Head | Lying barbell triceps extension behind the head | skullcrusher
+Lying High Bench Barbell Curl | | prone-incline-curl
+Narrow Stance Squats | Narrow-stance barbell squat | squat
+Neck Press | Barbell neck press | bench-press
+One-Arm Long Bar Row | One-arm landmine row | one-arm-landmine-row
+One-Arm Side Deadlift | Suitcase barbell deadlift | -
+One Arm Floor Press | One-arm barbell floor press | -
+One Leg Barbell Squat | Barbell Bulgarian split squat | barbell-bulgarian
+Palms-Down Wrist Curl Over A Bench | Barbell reverse wrist curl over a bench | bench-wrist-curl
+Palms-Up Barbell Wrist Curl Over A Bench | Barbell wrist curl over a bench | bench-wrist-curl
+Press Sit-Up | Barbell press sit-up | press-sit-up
+Reverse Triceps Bench Press | Reverse-grip bench press | bench-press
+Rocking Standing Calf Raise | Rocking barbell calf raise | barbell-calf
+Seated Barbell Twist | | seated-twist-bar
+Seated Close-Grip Concentration Barbell Curl | Seated close-grip barbell curl | seated-curl
+Seated Palm-Up Barbell Wrist Curl | Seated barbell wrist curl | wrist-curl
+Seated Palms-Down Barbell Wrist Curl | Seated barbell reverse wrist curl | wrist-curl
+Single-Arm Linear Jammer | One-arm landmine press | one-arm-landmine-press
+Snatch Pull | | high-pull
+Speed Squats | Speed squat | squat
+Squat Jerk | | squat-jerk
+Squat with Plate Movers | | squat
+Standing Barbell Press Behind Neck | Behind-the-neck press | press
+Standing Bradford Press | Standing Bradford press | press
+Standing Front Barbell Raise Over Head | Overhead barbell front raise | overhead-front-raise
+Standing Overhead Barbell Triceps Extension | Overhead barbell triceps extension | overhead-extension
+Standing Palms-Up Barbell Behind The Back Wrist Curl | Behind-the-back barbell wrist curl | behind-back-wrist-curl
+Stiff Leg Barbell Good Morning | Stiff-leg good morning | good-morning
+Straight Bar Bench Mid Rows | Standing bench barbell row | row
+Straight Raises on Incline Bench | Barbell raise on an incline bench | prone-incline-front-raise
+T-Bar Row with Handle | T-bar row | landmine-row
+Weighted Jump Squat | Barbell jump squat | barbell-jump-squat
+Weighted Sissy Squat | | sissy-squat:none
+Wide-Grip Decline Barbell Bench Press | | decline-press
+Wide-Grip Decline Barbell Pullover | | decline-pullover
+Wide-Grip Standing Barbell Curl | Wide-grip barbell curl | curl
+Wide Stance Barbell Squat | Wide-stance barbell squat | squat
+Wrist Rotations with Straight Bar | Barbell wrist rotation | -
+Zercher Squats | Zercher squat | zercher-squat
+Weighted Squat | Belt squat with a dip belt | -
+Axle Deadlift | | deadlift
+Trap Bar Deadlift | | side-handle-deadlift:dumbbell
+
+## ez bar:barbell
+Close-Grip EZ Bar Curl | Close-grip EZ-bar curl | curl
+Decline Close-Grip Bench To Skull Crusher | Decline close-grip press to skullcrusher | decline-extension
+Decline EZ Bar Triceps Extension | Decline EZ-bar skullcrusher | decline-extension
+Incline Barbell Triceps Extension | Incline EZ-bar triceps extension | incline-extension
+Bodyweight Flyes | EZ-bar rollout fly | -
+Close-Grip EZ-Bar Curl with Band | Banded close-grip EZ-bar curl | curl
+Close-Grip EZ-Bar Press | Close-grip EZ-bar press | close-bench-press
+Lying Close-Grip Barbell Triceps Press To Chin | Lying EZ-bar press to chin | skullcrusher
+Lying Triceps Press | Lying EZ-bar triceps press | skullcrusher
+Reverse Barbell Preacher Curls | EZ-bar reverse preacher curl | preacher-curl
+Spider Curl | EZ-bar spider curl | prone-incline-curl
+
+## smith machine:barbell
+Decline Smith Press | Smith machine wide decline press | decline-press
+Smith Incline Shoulder Raise | Smith machine incline shoulder raise | -
+Smith Machine Behind the Back Shrug | Smith machine behind-the-back shrug | behind-back-shrug
+Smith Machine Close-Grip Bench Press | | close-bench-press
+Smith Machine Hang Power Clean | | hang-clean
+Smith Machine Hip Raise | | -
+Smith Machine Leg Press | | -
+Smith Machine One-Arm Upright Row | | one-arm-upright-row:none
+Smith Machine Pistol Squat | | -
+Smith Machine Reverse Calf Raises | Smith machine reverse calf raise | barbell-calf
+Smith Single-Leg Split Squat | Smith machine Bulgarian split squat | barbell-bulgarian
+Chair Squat | Smith machine chair squat | squat
+
+## body weight
+Hanging Pike | | hanging-leg-raise
+Butt Kicks | Butt kicks | butt-kick
+Hill Sprints | Hill sprint | run
+Shadow Boxing | | boxing
+Trail Running/Walking | Trail running | run
+Walking, Outdoor | Walking | walk
+Alternate Leg Diagonal Bound | Diagonal bound | skater
+Bench Jump | | box-jump
+Carioca Quick Step | | -
+Double Leg Butt Kick | Double-leg butt kick | tuck-jump
+Fast Skipping | | high-knees
+Frog Hops | Frog hop | long-jump
+Isometric Chest Squeezes | Isometric chest squeeze | -
+Knee Tuck Jump | Tuck jump | tuck-jump
+Kneeling Arm Drill | | -
+Lateral Bound | | skater
+Linear 3-Part Start Technique | Three-part sprint start | -
+Linear Acceleration Wall Drill | Wall sprint drill | wall-drill
+Moving Claw Series | | -
+Plyo Push-up | Plyometric push-up | push-up
+Rocket Jump | | jump-squat
+Scissors Jump | Scissor jump | split-jump
+Side Standing Long Jump | Lateral long jump | lateral-hop:none
+Single Leg Butt Kick | Single-leg butt kick jump | single-leg-hop
+Split Jump | | split-jump
+Alternating Split Squat Jumps | Alternating split squat jump | split-jump
+Standing Long Jump | | long-jump
+Star Jump | | star-jump
+3/4 Sit-Up | Three-quarter sit-up | sit-up
+Bent-Knee Hip Raise | Bent-knee hip raise | reverse-crunch
+Body-Up | Body-up triceps press | -
+Body Tricep Press | Bodyweight triceps press | -
+Bottoms Up | Bottoms-up leg raise | leg-raise
+Butt-Ups | Butt-up | -
+Clock Push-Up | | push-up
+Close-Grip Push-Up off of a Dumbbell | Close-grip push-up on a dumbbell | close-push-up
+Cocoons | Cocoon | cocoon
+Cross-Body Crunch | | bicycle
+Crunch - Hands Overhead | Overhead crunch | crunch
+Decline Crunch | | decline-crunch
+Decline Oblique Crunch | | decline-crunch
+x Decline Push-Up
+Decline Reverse Crunch | | decline-reverse-crunch
+Elbow to Knee | Elbow-to-knee crunch | bicycle
+Flat Bench Leg Pull-In | Bench leg pull-in | seated-leg-tuck
+Flat Bench Lying Leg Raise | Bench lying leg raise | bench-leg-raise
+Floor Glute-Ham Raise | | nordic-curl
+x Flutter Kicks
+Frog Sit-Ups | Frog sit-up | sit-up
+Gorilla Chin/Crunch | Gorilla chin-up crunch | -
+Hyperextensions With No Hyperextension Bench | Partner back extension | back-extension
+Incline Push-Up Close-Grip | Close-grip incline push-up | incline-push-up
+x Incline Push-Up Medium
+Incline Push-Up Reverse Grip | Reverse-grip incline push-up | incline-push-up
+Incline Push-Up Wide | Wide incline push-up | incline-push-up
+Isometric Neck Exercise - Front And Back | Isometric neck hold, front and back | -
+Isometric Neck Exercise - Sides | Isometric neck hold, sides | -
+Isometric Wipers | Push-up wiper | wide-push-up
+Janda Sit-Up | | sit-up
+Leg Lift | Standing rear leg lift | cable-kickback
+Leg Pull-In | Lying leg pull-in | reverse-crunch
+Natural Glute Ham Raise | Nordic hamstring curl | nordic-curl
+Oblique Crunches | Oblique crunch | bicycle
+Oblique Crunches - On The Floor | Side-lying oblique crunch | -
+Prone Manual Hamstring | Partner hamstring curl | -
+Push Up to Side Plank | Push-up to side plank | -
+Pushups (Close and Wide Hand Positions) | Close and wide push-up | wide-push-up
+Seated Flat Bench Leg Pull-In | Seated bench leg pull-in | seated-leg-tuck
+Seated Leg Tucks | Seated leg tuck | seated-leg-tuck
+Side Jackknife | | -
+  Lie on your side with your legs stacked, your lower arm on the floor in front of you and your upper hand behind your head.
+  Lift both legs and your upper body at the same time, bringing your elbow towards your hip.
+  Pause and squeeze your side.
+  Lower slowly, finish your reps, then change sides.
+Single-Arm Push-Up | One-arm push-up | one-arm-push-up
+Spider Crawl | | mountain-climber
+Standing Towel Triceps Extension | Towel triceps extension | overhead-extension
+Step-up with Knee Raise | Step-up with knee raise | step-up
+Tuck Crunch | | crunch
+V-Bar Pullup | V-bar pull-up | chin-up
+Wide-Grip Rear Pull-Up | Wide-grip pull-up to the neck | pull-up
+Alternating Hanging Knee Raises | Alternating hanging knee raise | hanging-knee-raise
+90/90 Hamstring | 90/90 hamstring stretch | lying-hamstring-stretch
+Adductor/Groin | Partner groin stretch | -
+All Fours Quad Stretch | | -
+Ankle Circles | | ankle-circles
+Ankle On The Knee | Figure-four glute stretch | figure-four-stretch
+Calf Stretch Elbows Against Wall | Elbows-on-wall calf stretch | calf-stretch
+Reverse Lunge with Torso Rotation | Reverse lunge with rotation | lunge-twist
+Seated Spinal Twist | | seated-spinal-twist
+Dynamic Back Stretch | | overhead-swings
+Dynamic Chest Stretch | | arm-swings
+Elbow Circles | | elbow-circles
+Elbows Back | Elbows-back chest stretch | chest-stretch
+Front Leg Raises | Front leg swing | front-leg-swing
+Groin and Back Stretch | | butterfly-stretch
+Groiners | Groiner | groiner
+Hip Circles (prone) | Kneeling hip circle | fire-hydrant
+Hug Knees To Chest | Knees-to-chest stretch | knees-to-chest
+Inchworm | | inchworm
+Iron Crosses (stretch) | Prone iron cross stretch | -
+Knee Across The Body | Knee-across-body stretch | -
+Knee Circles | | knee-circles
+Kneeling Forearm Stretch | | -
+Kneeling Hip Flexor | Kneeling hip flexor stretch | hip-flexor-stretch
+Leg-Up Hamstring Stretch | | lying-hamstring-stretch
+Looking At Ceiling | Kneeling quad stretch | kneeling-back-bend
+Lower Back Curl | | cobra
+Lying Crossover | Lying crossover stretch | -
+Lying Glute | Partner glute stretch | knee-to-chest
+Lying Prone Quadriceps | Partner prone quad stretch | -
+Middle Back Stretch | | torso-twist
+On Your Side Quad Stretch | Side-lying quad stretch | -
+One Arm Against Wall | One-arm wall lat stretch | wall-lat-stretch
+One Half Locust | Half locust stretch | -
+One Knee To Chest | Single knee-to-chest stretch | knee-to-chest
+Overhead Stretch | Standing overhead stretch | overhead-reach
+Pelvic Tilt Into Bridge | Pelvic tilt to bridge | bridge
+Rear Leg Raises | Rear leg raise | donkey-kick
+Runner's Stretch | | low-lunge
+Scissor Kick | | flutter-kick
+Seated Biceps | Seated biceps stretch | -
+Seated Calf Stretch | | seated-forward-fold
+Seated Floor Hamstring Stretch | | seated-forward-fold
+Seated Front Deltoid | Seated front shoulder stretch | -
+Seated Glute | Seated glute stretch | -
+Seated Hamstring | Partner seated hamstring stretch | seated-forward-fold
+Seated Overhead Stretch | | -
+Shoulder Circles | | shrug
+Shoulder Raise | Shoulder raise stretch | shrug
+Side-Lying Floor Stretch | Side-lying lat stretch | -
+Side Leg Raises | Side leg swing | leg-abduction
+Side Lying Groin Stretch | Side-lying groin stretch | -
+Side Wrist Pull | Side wrist pull stretch | -
+Sit Squats | Sit squat | air-squat
+Standing Hip Circles | Standing hip circle | hip-circle
+Standing Hip Flexors | Standing hip flexor stretch | -
+Standing Pelvic Tilt | | -
+Standing Soleus And Achilles Stretch | Soleus and Achilles stretch | calf-stretch
+Stomach Vacuum | | -
+The Straddle | Straddle stretch | straddle-stretch
+Toe Touchers | Lying toe touch | lying-toe-touch
+Tricep Side Stretch | Triceps side stretch | triceps-stretch
+Upper Back-Leg Grab | Upper back leg-grab stretch | forward-fold
+Upper Back Stretch | | upper-back-stretch
+Upward Stretch | Upward reach stretch | overhead-reach
+Windmills | Lying windmill stretch | -
+World's Greatest Stretch | World's greatest stretch | low-lunge
+Wrist Circles | | wrist-circles
+Kipping Muscle Up | Kipping muscle-up | muscle-up
+Muscle Up | Muscle-up | muscle-up
+Gironda Sternum Chins | Sternum chin-up | chin-up
+Knee/Hip Raise On Parallel Bars | Captain's chair knee raise | chair-knee-raise
+Mixed Grip Chin | Mixed-grip chin-up | chin-up
+One Arm Chin-Up | One-arm chin-up | -
+Parallel Bar Dip | Parallel bar triceps dip | dip
+Rocky Pull-Ups/Pulldowns | Rocky pull-up | pull-up
+Side To Side Chins | Side-to-side pull-up | pull-up
+Bodyweight Mid Row | Bodyweight mid row | inverted-row
+Donkey Calf Raises | Donkey calf raise | donkey-calf
+Single-Leg High Box Squat | Single-leg box squat | box-pistol
+One Handed Hang | One-hand hang | one-arm-hang
+Behind Head Chest Stretch | Behind-the-head chest stretch | -
+Chair Leg Extended Stretch | Chair hamstring stretch | raised-hamstring-stretch
+Chair Lower Back Stretch | Chair lat stretch | -
+Chair Upper Body Stretch | | -
+Chest And Front Of Shoulder Stretch | Chest and front shoulder stretch | chest-stretch
+Hamstring Stretch | Lying strap hamstring stretch | lying-hamstring-stretch
+IT Band and Glute Stretch | | -
+Intermediate Groin Stretch | Strap groin stretch | -
+Intermediate Hip Flexor and Quad Stretch | Hip flexor and quad stretch with a strap | -
+Lying Bent Leg Groin | Partner bent-leg groin stretch | -
+Lying Hamstring | Partner lying hamstring stretch | lying-hamstring-stretch
+On-Your-Back Quad Stretch | Lying quad stretch on a bench | -
+Overhead Lat | Partner overhead lat stretch | -
+Peroneals Stretch | | -
+Posterior Tibialis Stretch | | -
+Quad Stretch | Strap quad stretch | -
+Round The World Shoulder Stretch | Round-the-world shoulder stretch | -
+Seated Hamstring and Calf Stretch | Strap hamstring and calf stretch | seated-forward-fold
+Spinal Stretch | Seated spinal stretch | -
+Standing Biceps Stretch | | chest-stretch
+Standing Elevated Quad Stretch | Elevated quad stretch | -
+Standing Gastrocnemius Calf Stretch | Standing gastrocnemius stretch | calf-stretch
+Standing Hamstring and Calf Stretch | Standing strap hamstring stretch | -
+Aqua Jogging | | -
+Hiking | | walk
+Kickboard Swimming | | -
+Rowing, On Water | Rowing on water | -
+Rucking | | walk
+Shuttle Runs | Shuttle run | run
+Skating | | skater
+Swimming, Backstroke | Backstroke swimming | -
+Swimming, Breaststroke | Breaststroke swimming | -
+Swimming, Butterfly | Butterfly swimming | -
+Swimming, Freestyle | Freestyle swimming | -
+
+## box and hurdles:none
+Bench Sprint | Bench sprint | step-up
+Box Jump (Multiple Response) | Repeated box jump | box-jump
+Box Skip | | -
+Depth Jump Leap | | depth-jump
+Drop Push | Drop push-up | -
+Front Cone Hops (or hurdle hops) | Front cone hop | hurdle-hop
+Hurdle Hops | Hurdle hop | hurdle-hop
+Incline Push-Up Depth Jump | Push-up depth jump | -
+Lateral Box Jump | | lateral-box-jump
+Lateral Cone Hops | Lateral cone hop | lateral-hop
+Linear Depth Jump | | depth-jump
+Quick Leap | | -
+Side Hop-Sprint | Side hop to sprint | -
+Side to Side Box Shuffle | Side-to-side box shuffle | -
+Single-Cone Sprint Drill | | run
+Single-Leg Hop Progression | Single-leg hop | single-leg-hop
+Single-Leg Lateral Hop | | -
+Single-Leg Stride Jump | | -
+Single Leg Push-off | Single-leg push-off | -
+Stride Jump Crossover | | -
+
+## cable
+Alternating Cable Shoulder Press | | alternate-press
+Bent Over Low-Pulley Side Lateral | Bent-over cable rear delt raise | low-rear-fly
+Bosu Ball Cable Crunch With Side Bends | Bosu ball cable crunch | -
+Cable Deadlifts | Cable deadlift | cable-deadlift
+Cable Incline Pushdown | Incline cable straight-arm pushdown | -
+Cable Incline Triceps Extension | Incline cable triceps extension | incline-cable-extension
+Cable Internal Rotation | | internal-rotation
+Cable Iron Cross | | crossover
+Cable Judo Flip | | -
+Cable Lying Triceps Extension | Lying cable triceps extension | lying-cable-extension
+Cable One Arm Tricep Extension | One-arm cable pushdown | one-arm-pushdown
+Cable Preacher Curl | | cable-preacher-curl
+Cable Rear Delt Fly | | low-rear-fly
+Cable Reverse Crunch | | cable-reverse-crunch
+Cable Rope Overhead Triceps Extension | Rope overhead triceps extension | cable-overhead-extension
+Cable Rope Rear-Delt Rows | Rope rear delt row | face-pull
+Cable Russian Twists | Cable Russian twist | -
+Cable Seated Crunch | Seated cable crunch | seated-cable-crunch
+Cable Seated Lateral Raise | Seated cable lateral raise | seated-cable-lateral-raise
+Cable Wrist Curl | | cable-wrist-curl
+Elevated Cable Rows | Elevated cable row | seated-row
+Flat Bench Cable Flyes | Flat bench cable fly | cable-bench-fly
+Front Cable Raise | Cable front raise | cable-front-raise
+Full Range-Of-Motion Lat Pulldown | Full-range lat pulldown | pull
+Incline Cable Chest Press | | cable-incline-press
+Incline Cable Flye | Incline cable fly | cable-incline-fly
+Kneeling Cable Crunch With Alternating Oblique Twists | Kneeling cable oblique crunch | cable-crunch
+Kneeling Cable Triceps Extension | | kneeling-extension
+Kneeling High Pulley Row | Kneeling high cable row | kneeling-high-row
+Kneeling Single-Arm High Pulley Row | One-arm kneeling high cable row | one-arm-kneeling-high-row
+Low Cable Triceps Extension | Low cable overhead triceps extension | cable-overhead-extension
+Low Pulley Row To Neck | Low cable row to the neck | seated-row
+Lying Cable Curl | | lying-cable-curl
+Lying Close-Grip Bar Curl On High Pulley | Lying high cable curl | lying-high-curl
+One-Arm High-Pulley Cable Side Bends | High cable side bend | -
+One Arm Lat Pulldown | One-arm lat pulldown | one-arm-pulldown
+Overhead Cable Curl | Two-arm overhead cable curl | high-curl
+Pallof Press With Rotation | Pallof press with rotation | pallof-twist
+Rope Crunch | Kneeling rope crunch | cable-crunch
+x Seated Cable Shoulder Press
+Seated One-arm Cable Pulley Rows | One-arm seated cable row | one-arm-seated-row
+Seated Two-Arm Palms-Up Low-Pulley Wrist Curl | Seated cable wrist curl | cable-wrist-curl
+Shotgun Row | One-arm shotgun cable row | one-arm-standing-row
+Single-Arm Cable Crossover | One-arm cable crossover | one-arm-crossover
+Standing Cable Lift | Low-to-high cable woodchop | cable-lift
+Standing Low-Pulley One-Arm Triceps Extension | One-arm overhead cable triceps extension | one-arm-extension
+Standing One-Arm Cable Curl | One-arm cable curl | one-arm-curl
+Standing Rope Crunch | | standing-cable-crunch
+Triceps Pushdown - V-Bar Attachment | V-bar pushdown | pushdown
+Wide-Grip Pulldown Behind The Neck | Behind-the-neck pulldown | pull
+
+## dumbbell
+Dumbbell Seated Box Jump | | box-jump:none
+Vertical Swing | Dumbbell vertical swing | swing
+Alternate Hammer Curl | Alternating hammer curl | alternate-hammer-curl
+Alternate Incline Dumbbell Curl | Alternating incline dumbbell curl | alternate-incline-curl
+Alternating Deltoid Raise | | lateral-to-front-raise
+Around The Worlds | Around the world | around-the-world
+Bent-Arm Dumbbell Pullover | | pullover
+Bent Over Dumbbell Rear Delt Raise With Head On Bench | Head-supported rear delt raise | reverse-fly
+Bent Over Two-Dumbbell Row With Palms In | Neutral-grip two-dumbbell row | row
+Calf Raise On A Dumbbell | | calf:none
+Close-Grip Dumbbell Press | | close-bench-press
+Cross Body Hammer Curl | Cross-body hammer curl | cross-body-curl
+Cuban Press | | cuban-press
+Decline Dumbbell Flyes | Decline dumbbell fly | decline-fly
+Decline Dumbbell Triceps Extension | | decline-extension
+Dumbbell Bench Press with Neutral Grip | Neutral-grip dumbbell bench press | bench-press
+Dumbbell Incline Shoulder Raise | Incline dumbbell shoulder raise | -
+Dumbbell Lying One-Arm Rear Lateral Raise | One-arm prone rear delt raise | one-arm-prone-rear-raise
+Dumbbell Lying Pronation | Dumbbell pronation | -
+Dumbbell Lying Rear Lateral Raise | Prone rear delt raise | prone-rear-raise
+Dumbbell Lying Supination | Dumbbell supination | -
+Dumbbell One-Arm Triceps Extension | One-arm overhead dumbbell extension | one-arm-extension
+Dumbbell One-Arm Upright Row | One-arm dumbbell upright row | one-arm-upright-row
+Dumbbell Prone Incline Curl | Prone incline dumbbell curl | prone-incline-curl
+Dumbbell Scaption | | scaption
+Dumbbell Seated One-Leg Calf Raise | Seated one-leg dumbbell calf raise | seated-calf
+Dumbbell Squat To A Bench | Dumbbell bench squat | dumbbell-box-squat
+Dumbbell Tricep Extension -Pronated Grip | Pronated-grip dumbbell triceps extension | skullcrusher
+Flexor Incline Dumbbell Curls | Flexor incline dumbbell curl | incline-curl
+x Front Dumbbell Raise
+Front Incline Dumbbell Raise | Incline dumbbell front raise | incline-front-raise
+Hammer Grip Incline DB Bench Press | Hammer-grip incline dumbbell press | incline-press
+Incline Dumbbell Bench With Palms Facing In | Neutral-grip incline dumbbell press | incline-press
+Incline Dumbbell Flyes - With A Twist | Incline dumbbell fly with a twist | incline-fly
+Incline Hammer Curls | Incline hammer curl | incline-curl
+Incline Inner Biceps Curl | Incline inner-biceps curl | incline-curl
+Iron Cross | Dumbbell iron cross | -
+  Stand with your feet shoulder-width apart and a light dumbbell in each hand.
+  Raise your arms out to your sides until they are level with your shoulders, palms down.
+  Keeping your arms straight and level, bring them together in front of you.
+  Open them back out to your sides, then lower them.
+Lying One-Arm Lateral Raise | Lying one-arm lateral raise | -
+Lying Rear Delt Raise | Lying rear delt raise | prone-rear-raise
+Lying Supine Dumbbell Curl | Lying dumbbell curl | -
+Middle Back Shrug | | prone-incline-shrug
+One-Arm Flat Bench Dumbbell Flye | One-arm dumbbell fly | one-arm-fly
+One-Arm Incline Lateral Raise | | -
+One-Arm Side Laterals | One-arm dumbbell lateral raise | one-arm-lateral-raise
+One Arm Dumbbell Bench Press | One-arm dumbbell bench press | one-arm-bench-press
+One Arm Dumbbell Preacher Curl | One-arm dumbbell preacher curl | one-arm-preacher-curl
+One Arm Pronated Dumbbell Triceps Extension | One-arm pronated triceps extension | -
+One Arm Supinated Dumbbell Triceps Extension | One-arm supinated triceps extension | -
+Palms-Down Dumbbell Wrist Curl Over A Bench | Dumbbell reverse wrist curl over a bench | bench-wrist-curl
+Palms-Up Dumbbell Wrist Curl Over A Bench | Dumbbell wrist curl over a bench | bench-wrist-curl
+Power Partials | Partial lateral raise | lateral-raise
+Preacher Hammer Dumbbell Curl | Preacher hammer curl | preacher-hammer-curl
+Reverse Flyes | Chest-supported reverse fly | prone-incline-fly
+Reverse Flyes With External Rotation | Reverse fly with external rotation | prone-incline-fly
+Seated Bent-Over One-Arm Dumbbell Triceps Extension | Seated one-arm triceps kickback | seated-one-arm-kickback
+Seated Bent-Over Rear Delt Raise | Seated rear delt raise | seated-rear-raise
+Seated Bent-Over Two-Arm Dumbbell Triceps Extension | Seated two-arm triceps kickback | seated-kickback
+Seated Dumbbell Inner Biceps Curl | Seated inner-biceps curl | seated-curl
+Seated Dumbbell Palms-Down Wrist Curl | Seated dumbbell reverse wrist curl | wrist-curl
+Seated Dumbbell Palms-Up Wrist Curl | Seated dumbbell wrist curl | wrist-curl
+x Seated Dumbbell Press
+Seated One-Arm Dumbbell Palms-Down Wrist Curl | One-arm dumbbell reverse wrist curl | one-arm-wrist-curl
+Seated One-Arm Dumbbell Palms-Up Wrist Curl | One-arm dumbbell wrist curl | one-arm-wrist-curl
+Seated Side Lateral Raise | Seated dumbbell lateral raise | seated-lateral-raise
+Seated Triceps Press | Seated dumbbell triceps press | seated-extension
+See-Saw Press (Alternating Side Press) | Dumbbell see-saw press | alternate-press
+Side Laterals to Front Raise | Lateral raise to front raise | lateral-to-front-raise
+Single Dumbbell Raise | Single-dumbbell front raise | front-raise
+Spell Caster | Dumbbell spell caster | -
+x Split Squat with Dumbbells
+Standing Alternating Dumbbell Press | Alternating dumbbell press | alternate-press
+Standing Bent-Over One-Arm Dumbbell Triceps Extension | One-arm triceps kickback | one-arm-kickback
+x Standing Bent-Over Two-Arm Dumbbell Triceps Extension
+Standing Concentration Curl | | -
+Standing Dumbbell Straight-Arm Front Delt Raise Above Head | Overhead dumbbell front raise | overhead-front-raise
+Standing Inner-Biceps Curl | Standing inner-biceps curl | curl
+Standing One-Arm Dumbbell Curl Over Incline Bench | One-arm curl over an incline bench | one-arm-preacher-curl
+Standing One-Arm Dumbbell Triceps Extension | Standing one-arm triceps extension | one-arm-extension
+Standing Palm-In One-Arm Dumbbell Press | One-arm neutral-grip dumbbell press | one-arm-press
+Standing Palms-In Dumbbell Press | Neutral-grip dumbbell shoulder press | press
+Stiff-Legged Dumbbell Deadlift | Stiff-leg dumbbell deadlift | hinge
+Tate Press | | tate-press
+Two-Arm Dumbbell Preacher Curl | Two-arm dumbbell preacher curl | preacher-curl
+Zottman Curl | | curl
+Zottman Preacher Curl | | preacher-curl
+Circus Bell | Circus dumbbell press | one-arm-clean-and-press
+Crucifix | Dumbbell crucifix hold | lateral-raise
+
+## exercise ball:none
+Ball Leg Curl | Exercise ball leg curl | ball-leg-curl
+Crunch - Legs On Exercise Ball | Crunch with legs on a ball | ball-crunch-legs-up
+Downward Facing Balance | Exercise ball balance | -
+Exercise Ball Crunch | | ball-crunch
+Exercise Ball Pull-In | | ball-pull-in
+Physioball Hip Bridge | Exercise ball hip bridge | ball-bridge
+Push-Ups With Feet On An Exercise Ball | Push-up with feet on a ball | ball-push-up
+Weighted Ball Hyperextension | Exercise ball back extension | ball-back-extension
+Weighted Ball Side Bend | Exercise ball side bend | -
+Chest Stretch on Stability Ball | Exercise ball chest stretch | -
+Hug A Ball | Exercise ball back stretch | -
+Pyramid | Exercise ball pyramid stretch | -
+Torso Rotation | Exercise ball torso rotation | -
+
+## foam roller:none
+Brachialis-SMR | Foam roll upper arm | -
+Calves-SMR | Foam roll calves | roll-calves
+Hamstring-SMR | Foam roll hamstrings | roll-hamstrings
+Iliotibial Tract-SMR | Foam roll IT band | -
+Latissimus Dorsi-SMR | Foam roll lats | -
+Lower Back-SMR | Foam roll lower back | roll-lower-back
+Peroneals-SMR | Foam roll outer calf | -
+Piriformis-SMR | Foam roll glutes | roll-glutes
+Quadriceps-SMR | Foam roll quads | roll-quads
+Rhomboids-SMR | Foam roll upper back | roll-upper-back
+Anterior Tibialis-SMR | Foam roll shins | -
+Foot-SMR | Foot massage with a ball | -
+Neck-SMR | Neck massage with a ball | -
+
+## kettlebell
+Advanced Kettlebell Windmill | | windmill
+Alternating Floor Press | Alternating kettlebell floor press | alternate-floor-press
+Alternating Hang Clean | Alternating kettlebell hang clean | -
+Alternating Kettlebell Press | | alternate-press
+Alternating Kettlebell Row | | alternate-row
+Alternating Renegade Row | Kettlebell renegade row | renegade-row
+Bent Press | Kettlebell bent press | windmill
+Bottoms-Up Clean From The Hang Position | Bottoms-up kettlebell clean | one-arm-clean
+Double Kettlebell Alternating Hang Clean | | -
+Double Kettlebell Jerk | | push-press
+Double Kettlebell Push Press | | push-press
+Double Kettlebell Snatch | | hang-snatch
+Double Kettlebell Windmill | | -
+Extended Range One-Arm Kettlebell Floor Press | Extended-range kettlebell floor press | one-arm-floor-press
+Front Squats With Two Kettlebells | Double kettlebell front squat | front-squat
+Kettlebell Arnold Press | | arnold-press
+Kettlebell Dead Clean | | one-arm-clean
+Kettlebell Figure 8 | | -
+Kettlebell Halo with Overhead Extension | | halo
+Kettlebell Hang Clean | | one-arm-clean
+Kettlebell Pass Between The Legs | Kettlebell pass between the legs | -
+Kettlebell Pirate Ships | Kettlebell pirate ship | -
+Kettlebell Pistol Squat | | pistol
+Kettlebell Seated Press | Seated kettlebell press | seated-press
+Kettlebell Seesaw Press | Kettlebell see-saw press | alternate-press
+Kettlebell Thruster | | thruster
+Kettlebell Turkish Get-Up (Lunge style) | Turkish get-up, lunge style | turkish-get-up
+Kettlebell Turkish Get-Up (Squat style) | Turkish get-up, squat style | -
+Kettlebell Windmill | | windmill
+Leg-Over Floor Press | Leg-over kettlebell floor press | one-arm-floor-press
+Lunge Pass Through | Kettlebell lunge pass-through | -
+One-Arm Kettlebell Clean | | one-arm-clean
+One-Arm Kettlebell Clean and Jerk | | one-arm-clean-and-press
+One-Arm Kettlebell Floor Press | | one-arm-floor-press
+One-Arm Kettlebell Jerk | | one-arm-push-press
+One-Arm Kettlebell Para Press | One-arm kettlebell military press | one-arm-press
+One-Arm Kettlebell Push Press | | one-arm-push-press
+x One-Arm Kettlebell Row
+One-Arm Kettlebell Split Jerk | | one-arm-split-jerk
+One-Arm Kettlebell Split Snatch | | one-arm-split-snatch
+One-Arm Kettlebell Swings | One-arm kettlebell swing | one-arm-swing
+One-Arm Open Palm Kettlebell Clean | One-arm open-palm kettlebell clean | one-arm-clean
+One-Arm Overhead Kettlebell Squats | One-arm overhead kettlebell squat | one-arm-overhead-squat
+Open Palm Kettlebell Clean | Open-palm kettlebell clean | one-arm-clean
+Plyo Kettlebell Pushups | Plyo kettlebell push-up | -
+Two-Arm Kettlebell Clean | | hang-clean
+Two-Arm Kettlebell Jerk | | push-press
+Two-Arm Kettlebell Military Press | | press
+Two-Arm Kettlebell Row | | row
+
+## machine
+Assault Runner | Air runner | treadmill-run
+Elliptical Trainer | | elliptical
+Fan Bike | Air bike | bike
+Jogging, Treadmill | Treadmill jog | treadmill-run
+Recumbent Bike | | recumbent-bike
+Running, Treadmill | Treadmill run | treadmill-run
+Stairmaster | Stair climber | stair-climber
+Step Mill | | stair-climber
+Walking, Treadmill | Treadmill walk | treadmill-walk
+Glute Ham Raise | | glute-ham-raise
+Ab Crunch Machine | | machine-crunch
+Calf-Machine Shoulder Shrug | Calf machine shrug | shrug
+Calf Press | Calf press machine | leg-press-calf
+Calf Press On The Leg Press Machine | Leg press calf raise | leg-press-calf
+Dip Machine | | machine-dip
+Hack Squat | Hack squat machine | hack-squat
+Leverage Chest Press | Plate-loaded chest press | machine-press
+Leverage Deadlift | Plate-loaded deadlift | side-handle-deadlift
+Leverage Decline Chest Press | Plate-loaded decline press | machine-decline-press
+Leverage High Row | Plate-loaded high row | machine-high-row
+Leverage Incline Chest Press | Plate-loaded incline press | machine-incline-press
+Leverage Iso Row | Plate-loaded row | machine-row
+Leverage Shoulder Press | Plate-loaded shoulder press | seated-press
+Leverage Shrug | Plate-loaded shrug | shrug
+Lunge Sprint | Smith machine lunge sprint | barbell-split-squat:barbell
+Lying Machine Squat | | leg-press
+Lying T-Bar Row | Chest-supported T-bar row | supported-landmine-row:barbell
+Machine Bicep Curl | Machine biceps curl | preacher-curl
+Machine Triceps Extension | | machine-extension
+Narrow Stance Hack Squats | Narrow-stance hack squat | hack-squat
+Narrow Stance Leg Press | Narrow-stance leg press | leg-press
+Reverse Hyperextension | | reverse-hyper
+Reverse Machine Flyes | Reverse pec deck | reverse-pec-deck
+Seated Leg Curl | | seated-leg-curl
+Single-Leg Leg Extension | Single-leg extension | one-leg-extension
+Standing Calf Raises | Standing calf raise machine | calf
+Standing Leg Curl | | standing-leg-curl
+
+## medicine ball:none
+Backward Medicine Ball Throw | | scoop-throw:ball
+Catch and Overhead Throw | Medicine ball catch and overhead throw | overhead-throw:ball
+Chest Push from 3 point stance | Medicine ball push from a three-point stance | -
+Chest Push (multiple response) | Kneeling medicine ball push, repeated | kneeling-chest-pass:ball
+Chest Push (single response) | Kneeling medicine ball push | kneeling-chest-pass:ball
+Chest Push with Run Release | Medicine ball push with run | chest-pass:ball
+Medicine Ball Chest Pass | | chest-pass:ball
+Medicine Ball Full Twist | | standing-twist:ball
+Medicine Ball Scoop Throw | | scoop-throw:ball
+Overhead Slam | Medicine ball slam | ball-slam:ball
+Return Push from Stance | Medicine ball return push | chest-pass:ball
+Standing Two-Arm Overhead Throw | Medicine ball overhead throw | overhead-throw:ball
+Supine Chest Throw | Lying medicine ball chest throw | lying-chest-throw:ball
+Supine One-Arm Overhead Throw | Lying one-arm medicine ball throw | -
+Supine Two-Arm Overhead Throw | Lying two-arm medicine ball throw | lying-overhead-throw:ball
+One-Arm Medicine Ball Slam | | -
+Weighted Crunches | Medicine ball crunch | weighted-crunch:ball
+
+## weight plate:none
+Front Plate Raise | Plate front raise | front-raise:plate
+Lying Face Down Plate Neck Resistance | Plate neck extension | -
+Lying Face Up Plate Neck Resistance | Plate neck curl | -
+Otis-Up | Otis sit-up | press-sit-up:plate
+Plate Pinch | | -
+Plate Twist | | russian-twist:plate
+Reverse Plate Curls | Reverse plate curl | plate-curl:plate
+Standing Olympic Plate Hand Squeeze | Plate hand squeeze | -
+Svend Press | | chest-pass:plate
+Weighted Bench Dip | | bench-dip
+Weighted Sit-Ups - With Bands | Banded sit-up | -
+Car Drivers | Car driver | -
+
+## suspension trainer:none
+Inverted Row with Straps | Suspended inverted row | suspended-row:band
+Ring Dips | Ring dip | ring-dip:band
+Suspended Fallout | | suspended-fallout:band
+Suspended Push-Up | | suspended-push-up:band
+Suspended Reverse Crunch | | -
+Suspended Row | | suspended-row:band
+Suspended Split Squat | | bulgarian-split-squat
+
+## sled:none
+Prowler Sprint | | sled-push
+Sled Overhead Backward Walk | | -
+Sled Overhead Triceps Extension | | -
+Sled Reverse Flye | Sled reverse fly | sled-reverse-fly:band
+Sled Row | | sled-row:band
+Backward Drag | Backward sled drag | sled-drag:band
+Bear Crawl Sled Drags | Bear crawl sled drag | bear-crawl
+Forward Drag with Press | Sled drag with press | -
+Sled Drag - Harness | Harness sled drag | -
+Sled Push | | sled-push
+
+## strongman:none
+Heavy Bag Thrust | | -
+Sledgehammer Swings | Sledgehammer swing | -
+Atlas Stone Trainer | | stone-lift:ball
+Atlas Stones | Atlas stone lift | stone-lift:ball
+Car Deadlift | | side-handle-deadlift
+Conan's Wheel | Conan's wheel | -
+x Farmer's Walk
+Keg Load | | stone-lift:ball
+Log Lift | | clean-and-press:barbell
+Power Stairs | | -
+Rickshaw Carry | | carry
+Rickshaw Deadlift | | side-handle-deadlift
+Sandbag Load | | stone-lift:ball
+Tire Flip | | -
+Yoke Walk | | yoke-walk:barbell
+Chain Handle Extension | Chain triceps extension | -
+Chain Press | | -
+
+## other:none
+Ab Roller | Ab wheel rollout | rollout
+Balance Board | | -
+London Bridges | Rope London bridge | -
+Platform Hamstring Slides | Hamstring slide | -
+Rope Climb | | -
+Seated Head Harness Neck Resistance | Head harness neck extension | -
+Wrist Roller | | -

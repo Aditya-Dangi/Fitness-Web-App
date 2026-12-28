@@ -1,0 +1,21 @@
+<div class="screen">
+  <iframe
+    *ngIf="playing; else cover"
+    [src]="playing"
+    [title]="video.title"
+    allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen
+  ></iframe>
+  <ng-template #cover>
+    <button type="button" (click)="play()" [attr.aria-label]="'Play ' + video.title">
+      <img [src]="poster" alt="" loading="lazy" decoding="async" />
+      <span class="play"><app-icon name="play"></app-icon></span>
+    </button>
+  </ng-template>
+</div>
+<p class="title">{{ video.title }}</p>
+<p class="meta">
+  {{ video.channel }}<ng-container *ngIf="video.length">, {{ video.length }}</ng-container>
+  <a [href]="link" target="_blank" rel="noopener">Watch on YouTube</a>
+</p>

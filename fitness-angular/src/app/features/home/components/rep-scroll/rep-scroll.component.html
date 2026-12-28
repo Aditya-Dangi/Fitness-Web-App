@@ -1,0 +1,30 @@
+<section class="pin" aria-labelledby="coach-title">
+  <div class="container layout">
+    <div class="copy">
+      <h2 id="coach-title">It counts what counts</h2>
+      <p class="lead">
+        The form coach watches through your camera and only counts full, controlled reps. The video is
+        processed on your device and never uploaded.
+      </p>
+      <ol>
+        <li *ngFor="let rep of reps; let i = index" [class.current]="i === current">
+          <strong>{{ rep.name }}</strong>
+          <span>{{ rep.check }}</span>
+        </li>
+      </ol>
+      <a routerLink="/coach" class="btn btn-primary">Open the form coach <app-icon name="arrow"></app-icon></a>
+    </div>
+
+    <div class="figure">
+      <span class="count" [style.font-stretch]="stretch" aria-hidden="true">{{ count }}</span>
+      <app-body-canvas
+        [primary]="reps[current].regions"
+        [move]="reps[current].move"
+        [load]="reps[current].load"
+        [phase]="phase"
+        [yaw]="reps[current].yaw"
+        [label]="'Figure performing a ' + reps[current].name.toLowerCase() + ' as you scroll'"
+      ></app-body-canvas>
+    </div>
+  </div>
+</section>

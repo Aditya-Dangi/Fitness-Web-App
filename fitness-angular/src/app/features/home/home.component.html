@@ -1,5 +1,30 @@
-<div class="home-page">
-  <app-hero-banner></app-hero-banner>
-  <app-search-exercises></app-search-exercises>
-  <app-exercises-list></app-exercises-list>
+<div class="stage container">
+  <app-hero-banner class="hero"></app-hero-banner>
+
+  <aside class="figure" aria-label="Muscle figure">
+    <ng-container *ngIf="figure$ | async as figure">
+      <app-body-canvas
+        [primary]="figure.primary"
+        [secondary]="figure.secondary"
+        [move]="figure.move"
+        [load]="figure.load"
+        [yaw]="figure.yaw"
+        [pickable]="true"
+        [label]="'3D figure showing ' + figure.caption + '. Muscles can also be chosen from the lists on this page.'"
+        (musclePicked)="pickMuscle($event)"
+      ></app-body-canvas>
+      <p class="caption">
+        <strong>{{ figure.caption }}</strong>
+        <span>Click a muscle, or drag to turn</span>
+      </p>
+    </ng-container>
+  </aside>
+
+  <section id="exercises" class="explorer" aria-label="Exercises">
+    <app-search-exercises></app-search-exercises>
+    <app-exercises-list (preview)="preview$.next($event)"></app-exercises-list>
+  </section>
 </div>
+
+<app-rep-scroll></app-rep-scroll>
+<app-plan-prompt></app-plan-prompt>

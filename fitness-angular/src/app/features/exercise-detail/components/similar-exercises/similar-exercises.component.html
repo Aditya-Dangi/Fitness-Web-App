@@ -1,37 +1,13 @@
-<section class="similar-section">
-  <!-- Target muscle exercises -->
-  <div class="similar-block">
-    <h2 class="section-title">
-      Similar <span class="accent">Target Muscle</span> Exercises
-    </h2>
-    <ng-container *ngIf="targetExercises.length > 0; else loadingTarget">
-      <div class="horizontal-scroll">
-        <app-exercise-card
-          *ngFor="let exercise of targetExercises.slice(0, 10)"
-          [exercise]="exercise"
-        ></app-exercise-card>
-      </div>
-    </ng-container>
-    <ng-template #loadingTarget>
-      <app-loader></app-loader>
-    </ng-template>
+<section class="similar" *ngIf="targetExercises.length > 0">
+  <h2>More for {{ muscleLabel(exercise.target).toLowerCase() }}</h2>
+  <div class="track" tabindex="0" role="group" aria-label="Exercises for the same muscle">
+    <app-exercise-card *ngFor="let item of targetExercises" [exercise]="item"></app-exercise-card>
   </div>
+</section>
 
-  <!-- Equipment exercises -->
-  <div class="similar-block">
-    <h2 class="section-title">
-      Similar <span class="accent">Equipment</span> Exercises
-    </h2>
-    <ng-container *ngIf="equipmentExercises.length > 0; else loadingEquipment">
-      <div class="horizontal-scroll">
-        <app-exercise-card
-          *ngFor="let exercise of equipmentExercises.slice(0, 10)"
-          [exercise]="exercise"
-        ></app-exercise-card>
-      </div>
-    </ng-container>
-    <ng-template #loadingEquipment>
-      <app-loader></app-loader>
-    </ng-template>
+<section class="similar" *ngIf="equipmentExercises.length > 0">
+  <h2>Same equipment</h2>
+  <div class="track" tabindex="0" role="group" aria-label="Exercises with the same equipment">
+    <app-exercise-card *ngFor="let item of equipmentExercises" [exercise]="item"></app-exercise-card>
   </div>
 </section>

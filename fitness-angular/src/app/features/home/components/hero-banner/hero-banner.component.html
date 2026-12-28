@@ -1,23 +1,11 @@
-<section class="hero-section">
-  <div class="hero-content">
-    <p class="hero-subtitle">Fitness Club</p>
-    <h1 class="hero-title">
-      Sweat, Smile<br />And Repeat
-    </h1>
-    <p class="hero-description">
-      Discover the most effective exercises tailored just for you
-    </p>
-    <a href="#exercises" class="hero-cta">
-      Explore Exercises
-    </a>
+<div class="hero">
+  <h1><app-flex-text [lines]="headline"></app-flex-text></h1>
+  <p class="lead rise">
+    Pick one on the figure to see the exercises that work it. When you are ready, your camera counts
+    the reps and checks your form.
+  </p>
+  <div class="actions rise">
+    <a routerLink="/" fragment="exercises" class="btn btn-primary">Browse exercises</a>
+    <a routerLink="/coach" class="btn">Check my form <app-icon name="arrow"></app-icon></a>
   </div>
-
-  <span class="hero-watermark" aria-hidden="true">Exercise</span>
-
-  <img
-    src="assets/images/banner.png"
-    alt="Fitness hero"
-    class="hero-image"
-    fetchpriority="high"
-  />
-</section>
+</div>

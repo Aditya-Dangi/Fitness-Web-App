@@ -1,0 +1,85 @@
+dialog {
+  width: min(620px, calc(100vw - 24px));
+  max-height: calc(100vh - 24px);
+  padding: 0;
+  overflow-y: auto;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: var(--surface-color);
+  color: var(--text-color);
+
+  &[open] {
+    animation: rise 0.35s var(--ease-out);
+  }
+
+  &::backdrop {
+    background: rgba(8, 12, 15, 0.6);
+  }
+}
+
+form {
+  display: grid;
+  gap: var(--space-5);
+  padding: var(--space-5) clamp(18px, 4vw, 32px) clamp(18px, 4vw, 32px);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  h2 {
+    font-size: 2rem;
+  }
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+legend,
+label > span {
+  display: block;
+  margin-bottom: var(--space-2);
+  padding: 0;
+  font-weight: 620;
+}
+
+.week {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+
+  .chip {
+    padding: 0;
+  }
+}
+
+.when {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-5);
+
+  .field {
+    min-height: 40px;
+    padding: 6px 12px;
+  }
+}
+
+.keep {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  input {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    margin-top: 3px;
+    accent-color: var(--primary);
+  }
+}

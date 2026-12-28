@@ -1,55 +1,8 @@
-// --- Angular Material Theme --------------------------------------------------
-@use '@angular/material' as mat;
-@include mat.core();
+@use 'themes';
 
-$app-primary: mat.define-palette(mat.$red-palette, 600);
-$app-accent:  mat.define-palette(mat.$orange-palette, 400);
-$app-warn:    mat.define-palette(mat.$red-palette);
-
-$light-theme: mat.define-light-theme((
-  color: (
-    primary: $app-primary,
-    accent:  $app-accent,
-    warn:    $app-warn,
-  ),
-  typography: mat.define-typography-config(
-    $font-family: 'Inter, sans-serif',
-  ),
-  density: 0,
-));
-
-$dark-theme: mat.define-dark-theme((
-  color: (
-    primary: $app-primary,
-    accent:  $app-accent,
-    warn:    $app-warn,
-  ),
-));
-
-@include mat.all-component-themes($light-theme);
-
-.dark-theme {
-  @include mat.all-component-colors($dark-theme);
-}
-
-// --- Google Fonts -------------------------------------------------------------
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Alegreya:wght@400;700&display=swap');
-
-// --- CSS Custom Properties ----------------------------------------------------
+// --- Design tokens ------------------------------------------------------------
+// Colours are in themes.scss.
 :root {
-  // Brand & surfaces
-  --primary:           #ff2625;
-  --primary-hover:     #d41a1a;
-  --accent:            #fcc757;
-  --text-color:        #1a1a1a;
-  --text-secondary:    #666;
-  --surface-color:     #ffffff;
-  --card-bg:           #ffffff;
-  --footer-bg:         #fff3f4;
-  --border-color:      #e0e0e0;
-  --selected-card-bg:  #fff5f5;
-  --chip-bg:           #fff2db;
-
   // Spacing scale
   --space-1: 4px;
   --space-2: 8px;
@@ -59,82 +12,254 @@ $dark-theme: mat.define-dark-theme((
   --space-6: 32px;
   --space-7: 48px;
   --space-8: 64px;
+  --section: clamp(80px, 11vw, 160px);
+  --gutter: clamp(18px, 4vw, 64px);
 
   // Radii
-  --radius-sm: 8px;
-  --radius-md: 16px;
-  --radius-lg: 24px;
-  --radius-pill: 999px;
-
-  // Elevation
-  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
-  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.1);
-  --shadow-lg: 0 14px 36px rgba(0, 0, 0, 0.18);
+  --radius-sm: 5px;
+  --radius-md: 8px;
 
   // Motion & layout
-  --transition-fast: 0.2s ease;
-  --transition-base: 0.25s ease;
-  --container-max: 1488px;
-  --focus-ring: 0 0 0 3px rgba(255, 38, 37, 0.35);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --container-max: 1560px;
+  --header-height: 68px;
 }
 
-.dark-theme {
-  --text-color:        #f0f0f0;
-  --text-secondary:    #aaa;
-  --surface-color:     #1e1e2e;
-  --card-bg:           #252535;
-  --footer-bg:         #15151f;
-  --border-color:      #3a3a4a;
-  --selected-card-bg:  #2d1a1a;
-  --chip-bg:           #3a2f1a;
-
-  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.28);
-  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.32);
-  --shadow-lg: 0 14px 36px rgba(0, 0, 0, 0.4);
-}
-
-// --- Base reset ---------------------------------------------------------------
+// --- Base ---------------------------------------------------------------------
 *,
 *::before,
 *::after {
   box-sizing: border-box;
 }
 
-html,
-body {
-  height: 100%;
-  margin: 0;
-  padding: 0;
+html {
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
-  font-family: 'Inter', sans-serif;
+  margin: 0;
+  font-family: 'Archivo', system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.55;
   background: var(--surface-color);
   color: var(--text-color);
-  transition: background 0.3s ease, color 0.3s ease;
+  transition: background-color 0.35s, color 0.35s;
   -webkit-font-smoothing: antialiased;
 }
 
-// --- Accessibility: visible keyboard focus -------------------------------------
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 720;
+  line-height: 1.04;
+  letter-spacing: -0.028em;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: clamp(2.1rem, 1.3rem + 3.2vw, 4rem);
+  font-stretch: 104%;
+}
+
+h3 {
+  font-size: 1.3rem;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+
+p {
+  margin: 0;
+  max-width: 58ch;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img,
+video {
+  max-width: 100%;
+}
+
+::selection {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
 :focus-visible {
   outline: 2px solid var(--primary);
-  outline-offset: 2px;
+  outline-offset: 3px;
   border-radius: var(--radius-sm);
+}
+
+main:focus {
+  outline: none;
+}
+
+// --- Shared pieces --------------------------------------------------------------
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.lead {
+  color: var(--text-secondary);
+  font-size: clamp(1.125rem, 1.05rem + 0.4vw, 1.375rem);
+  line-height: 1.45;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 48px;
+  padding: 0 20px;
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-color);
+  font-weight: 640;
+  text-decoration: none;
+  white-space: nowrap;
+  // Buttons flex like the headline does.
+  transition: background-color 0.2s, border-color 0.2s, font-stretch 0.35s var(--ease-out);
+
+  &:hover {
+    border-color: var(--text-color);
+    font-stretch: 108%;
+  }
+
+  &:active {
+    font-stretch: 94%;
+  }
+
+  &:disabled {
+    opacity: 0.55;
+    cursor: default;
+    font-stretch: 100%;
+  }
+}
+
+.btn-primary {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--on-primary);
+
+  &:hover {
+    border-color: var(--primary-hover);
+    background: var(--primary-hover);
+  }
+}
+
+.btn-icon {
+  width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border-color: transparent;
+
+  &:hover {
+    border-color: var(--border-color);
+  }
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chip {
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-color);
+  font-size: 0.9375rem;
+  font-weight: 560;
+  white-space: nowrap;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+
+  &:hover {
+    border-color: var(--text-color);
+  }
+
+  &[aria-pressed='true'] {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: var(--on-primary);
+  }
+}
+
+.field {
+  width: 100%;
+  min-height: 56px;
+  padding: 14px 16px;
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-sm);
+  background: var(--card-bg);
+  color: var(--text-color);
+
+  &::placeholder {
+    color: var(--text-secondary);
+    opacity: 1;
+  }
+
+  &:focus {
+    outline: 2px solid var(--primary);
+    outline-offset: -1px;
+    border-color: transparent;
+  }
+}
+
+// --- Page entrance ----------------------------------------------------------------
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+
+.rise {
+  animation: rise 0.7s var(--ease-out) backwards;
 }
 
 // --- Skip link (screen-reader / keyboard users) --------------------------------
 .skip-link {
   position: absolute;
-  top: -48px;
+  top: -80px;
   left: 12px;
   z-index: 2000;
-  background: var(--primary);
-  color: #fff;
   padding: 12px 20px;
   border-radius: var(--radius-sm);
-  text-decoration: none;
+  background: var(--primary);
+  color: var(--on-primary);
   font-weight: 700;
-  transition: top var(--transition-fast);
+  text-decoration: none;
 
   &:focus {
     top: 12px;
@@ -147,32 +272,9 @@ body {
   *::before,
   *::after {
     animation-duration: 0.001ms !important;
+    animation-delay: 0s !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
     scroll-behavior: auto !important;
   }
-}
-
-// --- Global scrollbar ---------------------------------------------------------
-::-webkit-scrollbar {
-  width: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--surface-color);
-}
-
-::-webkit-scrollbar-thumb {
-  background: #ff2625;
-  border-radius: 4px;
-}
-
-// --- Angular Material overrides -----------------------------------------------
-.mat-mdc-paginator {
-  background: transparent !important;
-  color: var(--text-color) !important;
-}
-
-.mat-mdc-form-field-subscript-wrapper {
-  display: none;
 }

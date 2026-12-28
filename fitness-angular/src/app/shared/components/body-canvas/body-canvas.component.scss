@@ -1,0 +1,54 @@
+:host {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+:host([hidden]) {
+  display: none;
+}
+
+// Out of the flow: its drawing size follows the container, so it must never
+// be able to stretch the container in return.
+canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  // Fades the floor shadow out before it reaches the edge.
+  -webkit-mask-image: linear-gradient(#000 96%, transparent);
+  mask-image: linear-gradient(#000 96%, transparent);
+  cursor: grab;
+  // Vertical swipes still scroll the page; horizontal ones turn the figure.
+  touch-action: pan-y;
+
+  &:active {
+    cursor: grabbing;
+  }
+
+  &.pickable.over-muscle {
+    cursor: pointer;
+  }
+}
+
+.tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 5px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--text-color);
+  color: var(--surface-color);
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s;
+
+  &.shown {
+    opacity: 1;
+  }
+}

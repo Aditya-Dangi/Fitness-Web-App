@@ -1,47 +1,20 @@
-.similar-section {
-  padding: 0 20px 60px;
+.similar {
+  margin-top: var(--section);
+}
 
-  .similar-block {
-    margin-bottom: 80px;
-  }
+.track {
+  display: flex;
+  gap: var(--space-5);
+  margin: var(--space-6) calc(var(--gutter) * -1) 0;
+  padding: 0 var(--gutter) var(--space-4);
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: var(--gutter);
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-color) transparent;
 
-  .section-title {
-    font-size: clamp(24px, 4vw, 44px);
-    font-weight: 700;
-    color: var(--text-color);
-    margin: 0 0 32px;
-
-    .accent {
-      color: var(--primary);
-      text-transform: capitalize;
-    }
-  }
-
-  .horizontal-scroll {
-    display: flex;
-    gap: 24px;
-    overflow-x: auto;
-    padding: 16px 4px 20px;
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
-
-    &::-webkit-scrollbar {
-      height: 6px;
-    }
-
-    &::-webkit-scrollbar-track {
-      background: transparent;
-      border-radius: 3px;
-    }
-
-    &::-webkit-scrollbar-thumb {
-      background: var(--primary);
-      border-radius: 3px;
-    }
-
-    app-exercise-card {
-      scroll-snap-align: start;
-      flex-shrink: 0;
-    }
+  app-exercise-card {
+    flex: 0 0 min(220px, 62vw);
+    scroll-snap-align: start;
   }
 }

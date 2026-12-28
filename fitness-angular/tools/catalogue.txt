@@ -1,0 +1,610 @@
+# slug | name | Free Exercise DB id, or - for steps written here | move | equipment[:what the figure holds] | target
+# Steps for "-" rows follow, indented. "+" lists secondary muscles, "@" sets the level.
+
+## Chest
+bb-bench | Barbell bench press | Barbell_Bench_Press_-_Medium_Grip | bench-press | barbell
+wide-grip-bench-press | Wide-grip bench press | Wide-Grip_Barbell_Bench_Press | bench-press | barbell
+incline-bench-press | Incline barbell bench press | Barbell_Incline_Bench_Press_-_Medium_Grip | incline-press | barbell
+decline-bench-press | Decline barbell bench press | Decline_Barbell_Bench_Press | decline-press | barbell
+smith-bench-press | Smith machine bench press | Smith_Machine_Bench_Press | bench-press | smith machine:barbell
+smith-incline-press | Smith machine incline press | Smith_Machine_Incline_Bench_Press | incline-press | smith machine:barbell
+smith-decline-press | Smith machine decline press | Smith_Machine_Decline_Press | decline-press | smith machine:barbell
+db-bench | Dumbbell bench press | Dumbbell_Bench_Press | bench-press | dumbbell
+incline-dumbbell-press | Incline dumbbell press | Incline_Dumbbell_Press | incline-press | dumbbell
+decline-dumbbell-press | Decline dumbbell press | Decline_Dumbbell_Bench_Press | decline-press | dumbbell
+dumbbell-fly | Dumbbell fly | Dumbbell_Flyes | fly | dumbbell
+incline-dumbbell-fly | Incline dumbbell fly | Incline_Dumbbell_Flyes | incline-fly | dumbbell
+dumbbell-pullover | Dumbbell pullover | Straight-Arm_Dumbbell_Pullover | pullover | dumbbell
+cable-fly | Cable crossover | Cable_Crossover | crossover | cable
+low-cable-crossover | Low cable crossover | Low_Cable_Crossover | low-crossover | cable
+cable-chest-press | Standing cable chest press | Standing_Cable_Chest_Press | push | cable
+machine-chest-press | Machine chest press | Machine_Bench_Press | machine-press | machine:cable
+pec-deck | Pec deck | Butterfly | pec-deck | machine
+band-chest-press | Band chest press | - | push | band | pectorals
+  Fix a band behind you at chest height and hold an end in each hand.
+  Step forward until the band pulls lightly, with your hands beside your chest and elbows slightly below shoulder height.
+  Press both hands forward until your arms are straight, bringing them close together.
+  Bring your hands back slowly until you feel a stretch across your chest.
+  + delts, triceps
+band-crossover | Band crossover | Cross_Over_-_With_Bands | crossover | band
+push-up | Push-up | Pushups | push-up | body weight
+wide-push-up | Wide push-up | Push-Up_Wide | wide-push-up | body weight
+incline-push-up | Incline push-up | Incline_Push-Up | incline-push-up | body weight
+decline-push-up | Decline push-up | Push-Ups_With_Feet_Elevated | decline-push-up | body weight
+knee-push-up | Knee push-up | - | knee-push-up | body weight | pectorals
+  Kneel and place your hands on the floor slightly wider than your shoulders.
+  Walk your knees back until your body is straight from your knees to your head.
+  Bend your elbows and lower your chest to just above the floor.
+  Press the floor away until your arms are straight, without letting your hips drop.
+  + triceps, delts
+scapular-push-up | Scapular push-up | - | scapular-push-up | body weight | serratus anterior
+  Start at the top of a push-up with straight arms and your hands under your shoulders.
+  Keep your elbows locked and let your chest sink a little as your shoulder blades come together.
+  Push the floor away so your shoulder blades spread apart and your upper back rounds slightly.
+  Keep the movement small and slow, and hold the top for a second.
+  + pectorals, abs
+chest-dip | Chest dip | Dips_-_Chest_Version | dip | body weight
+
+## Back
+pull-up | Pull-up | Pullups | pull-up | body weight
+weighted-pull-up | Weighted pull-up | Weighted_Pull_Ups | pull-up | body weight
+chin-up | Chin-up | Chin-Up | chin-up | body weight
+scapular-pull-up | Scapular pull-up | Scapular_Pull-Up | scapular-pull-up | body weight
+inverted-row | Inverted row | Inverted_Row | inverted-row | body weight
+pulldown | Lat pulldown | Wide-Grip_Lat_Pulldown | pull | cable
+close-grip-pulldown | Close-grip pulldown | Close-Grip_Front_Lat_Pulldown | close-pulldown | cable
+underhand-pulldown | Underhand pulldown | Underhand_Cable_Pulldowns | close-pulldown | cable
+v-bar-pulldown | V-bar pulldown | V-Bar_Pulldown | close-pulldown | cable
+straight-arm-pulldown | Straight-arm pulldown | Straight-Arm_Pulldown | straight-arm-pulldown | cable
+rope-pulldown | Rope straight-arm pulldown | Rope_Straight-Arm_Pulldown | straight-arm-pulldown | cable
+band-pulldown | Band pulldown | - | pull | band | lats
+  Fix a band overhead, for example over a pull-up bar or a closed door, and sit or kneel below it.
+  Hold the ends with your arms straight up and slightly wider than your shoulders.
+  Pull your elbows down towards your back pockets until your hands reach shoulder height.
+  Pause, then let your arms rise slowly until they are straight.
+  + biceps, upper back
+band-straight-arm-pulldown | Band straight-arm pulldown | - | straight-arm-pulldown | band | lats
+  Fix a band above head height in front of you and hold it with straight arms.
+  Step back until the band is tight, lean forward slightly and brace your stomach.
+  Keep your arms straight and pull your hands down to your thighs.
+  Let them rise slowly to head height.
+  + triceps, abs
+bb-row | Bent-over barbell row | Bent_Over_Barbell_Row | row | barbell
+reverse-grip-row | Reverse-grip barbell row | Reverse_Grip_Bent-Over_Rows | row | barbell
+smith-row | Smith machine row | Smith_Machine_Bent_Over_Row | row | smith machine:barbell
+db-row | One-arm dumbbell row | One-Arm_Dumbbell_Row | one-arm-row | dumbbell
+two-dumbbell-row | Bent-over dumbbell row | Bent_Over_Two-Dumbbell_Row | row | dumbbell
+chest-supported-row | Chest-supported row | Dumbbell_Incline_Row | chest-supported-row | dumbbell
+renegade-row | Renegade row | - | renegade-row | dumbbell | upper back
+  Start at the top of a push-up with each hand on a dumbbell and your feet wider than your hips.
+  Brace your stomach and press one dumbbell into the floor.
+  Row the other dumbbell to your hip without letting your hips turn.
+  Lower it with control, then do all reps on that side before changing.
+  + abs, biceps, lats
+  @ intermediate
+kettlebell-row | One-arm kettlebell row | - | one-arm-row | kettlebell | upper back
+  Put one knee and the same-side hand on a bench, with your back flat.
+  Hold a kettlebell in your free hand with your arm straight down.
+  Drive your elbow up and back until the bell reaches your hip.
+  Lower it until your arm is straight, and keep your shoulders level.
+  + lats, biceps
+cable-row | Seated cable row | Seated_Cable_Rows | seated-row | cable
+standing-cable-row | Standing cable row | - | standing-row | cable | upper back
+  Set a pulley to waist height and take a handle in each hand.
+  Step back until your arms are straight, with your knees soft and your chest tall.
+  Pull your elbows back past your ribs and squeeze your shoulder blades together.
+  Straighten your arms slowly without letting your shoulders roll forward.
+  + lats, biceps
+band-row | Band row | - | standing-row | band | upper back
+  Fix a band in front of you at waist height and hold an end in each hand.
+  Step back until the band is tight, with your knees soft and your chest tall.
+  Pull your elbows back until your hands reach your ribs, and pause.
+  Straighten your arms slowly to the start.
+  + lats, biceps
+band-bent-over-row | Band bent-over row | - | row | band | upper back
+  Stand on the middle of a band and hold an end in each hand.
+  Push your hips back until your chest faces the floor, with a flat back.
+  Pull your hands to your lower ribs, keeping your elbows close.
+  Lower them slowly until your arms are straight.
+  + lats, biceps, spine
+face-pull | Face pull | Face_Pull | face-pull | cable
+band-face-pull | Band face pull | - | face-pull | band | delts
+  Fix a band at head height and hold it with your thumbs pointing back.
+  Step back until your arms are straight and the band is tight.
+  Pull your hands towards your ears, leading with high elbows.
+  Pause with your shoulder blades together, then return slowly.
+  + upper back, traps
+back-extension | Back extension | Hyperextensions_Back_Extensions | back-extension | body weight
+superman | Superman | Superman | superman | body weight
+barbell-shrug | Barbell shrug | Barbell_Shrug | barbell-shrug | barbell
+dumbbell-shrug | Dumbbell shrug | Dumbbell_Shrug | shrug | dumbbell
+cable-shrug | Cable shrug | Cable_Shrugs | barbell-shrug | cable
+barbell-upright-row | Barbell upright row | Upright_Barbell_Row | upright-row | barbell
+dumbbell-upright-row | Dumbbell upright row | Standing_Dumbbell_Upright_Row | upright-row | dumbbell
+cable-upright-row | Cable upright row | Upright_Cable_Row | upright-row | cable
+band-upright-row | Band upright row | Upright_Row_-_With_Bands | upright-row | band
+smith-upright-row | Smith machine upright row | Smith_Machine_Upright_Row | upright-row | smith machine:barbell
+kettlebell-high-pull | Kettlebell sumo high pull | Kettlebell_Sumo_High_Pull | high-pull | kettlebell
+
+## Shoulders
+bb-press | Barbell overhead press | Standing_Military_Press | press | barbell
+seated-barbell-press | Seated barbell press | Seated_Barbell_Military_Press | seated-press | barbell
+push-press | Push press | Push_Press | push-press | barbell
+db-press | Standing dumbbell press | Standing_Dumbbell_Press | press | dumbbell
+seated-dumbbell-press | Seated dumbbell press | Dumbbell_Shoulder_Press | seated-press | dumbbell
+one-arm-dumbbell-press | One-arm dumbbell press | Dumbbell_One-Arm_Shoulder_Press | one-arm-press | dumbbell
+arnold-press | Arnold press | Arnold_Dumbbell_Press | arnold-press | dumbbell
+dumbbell-push-press | Dumbbell push press | - | push-press | dumbbell | delts
+  Hold two dumbbells at your shoulders with your feet hip-width apart.
+  Dip a few centimetres by bending your knees, keeping your chest upright.
+  Drive up through your legs and use that speed to press the dumbbells overhead.
+  Lower them to your shoulders with soft knees, and reset before the next rep.
+  + triceps, quads, glutes
+  @ intermediate
+kettlebell-press | One-arm kettlebell press | One-Arm_Kettlebell_Military_Press_To_The_Side | one-arm-press | kettlebell
+band-press | Band shoulder press | Shoulder_Press_-_With_Bands | press | band
+cable-shoulder-press | Cable shoulder press | Cable_Shoulder_Press | press | cable
+machine-shoulder-press | Machine shoulder press | Machine_Shoulder_Military_Press | seated-press | machine
+smith-shoulder-press | Smith machine shoulder press | Smith_Machine_Overhead_Shoulder_Press | seated-press | smith machine:barbell
+pike-push-up | Pike push-up | - | pike-push-up | body weight | delts
+  Start in a push-up position, then walk your feet in and lift your hips high.
+  Look back towards your feet so your head is between your arms.
+  Bend your elbows and lower the top of your head towards the floor.
+  Press back up until your arms are straight, keeping your hips high.
+  + triceps, traps
+  @ intermediate
+handstand-push-up | Handstand push-up | Handstand_Push-Ups | handstand-push-up | body weight
+lateral-raise | Dumbbell lateral raise | Side_Lateral_Raise | lateral-raise | dumbbell
+cable-lateral-raise | Cable lateral raise | Standing_Low-Pulley_Deltoid_Raise | one-arm-lateral-raise | cable
+band-lateral-raise | Band lateral raise | Lateral_Raise_-_With_Bands | lateral-raise | band
+front-raise | Dumbbell front raise | Front_Two-Dumbbell_Raise | front-raise | dumbbell
+band-front-raise | Band front raise | - | front-raise | band | delts
+  Stand on a band and hold an end in each hand in front of your thighs.
+  Keep your arms nearly straight and lift both hands to shoulder height.
+  Pause without leaning back.
+  Lower your hands slowly over three seconds.
+  + pectorals
+reverse-fly | Bent-over reverse fly | - | reverse-fly | dumbbell | delts
+  Hold two light dumbbells, push your hips back and lean forward with a flat back.
+  Let your arms hang below your chest with your palms facing each other.
+  Raise both arms out to the sides until they are level with your back.
+  Lower them slowly, keeping the same bend in your elbows.
+  + upper back, traps
+band-pull-apart | Band pull-apart | Band_Pull_Apart | pull-apart | band
+cable-external-rotation | Cable external rotation | External_Rotation_with_Cable | external-rotation | cable
+band-external-rotation | Band external rotation | External_Rotation_with_Band | external-rotation | band
+band-internal-rotation | Band internal rotation | Internal_Rotation_with_Band | internal-rotation | band
+kettlebell-halo | Kettlebell halo | Kettlebell_Halo | halo | kettlebell
+arm-circles | Arm circles | Arm_Circles | arm-circles | body weight
+
+## Biceps and forearms
+bb-curl | Barbell curl | Barbell_Curl | curl | barbell
+ez-bar-curl | EZ-bar curl | EZ-Bar_Curl | curl | ez bar:barbell
+db-curl | Dumbbell curl | Dumbbell_Bicep_Curl | curl | dumbbell
+alternating-dumbbell-curl | Alternating dumbbell curl | Dumbbell_Alternate_Bicep_Curl | alternate-curl | dumbbell
+hammer-curl | Hammer curl | Hammer_Curls | hammer-curl | dumbbell
+seated-dumbbell-curl | Seated dumbbell curl | Seated_Dumbbell_Curl | seated-curl | dumbbell
+incline-dumbbell-curl | Incline dumbbell curl | Incline_Dumbbell_Curl | incline-curl | dumbbell
+concentration-curl | Concentration curl | Concentration_Curls | concentration-curl | dumbbell
+preacher-curl | Preacher curl | Preacher_Curl | preacher-curl | barbell
+machine-preacher-curl | Machine preacher curl | Machine_Preacher_Curls | preacher-curl | machine
+cable-curl | Cable curl | Standing_Biceps_Cable_Curl | curl | cable
+rope-hammer-curl | Rope hammer curl | Cable_Hammer_Curls_-_Rope_Attachment | hammer-curl | cable
+high-cable-curl | High cable curl | High_Cable_Curls | high-curl | cable
+band-curl | Band curl | - | curl | band | biceps
+  Stand on the middle of a band and hold an end in each hand, palms forward.
+  Keep your elbows beside your ribs and curl your hands to your shoulders.
+  Pause at the top without swinging your hips.
+  Lower your hands over about three seconds.
+  + forearms
+band-hammer-curl | Band hammer curl | - | hammer-curl | band | biceps
+  Stand on a band and hold an end in each hand with your palms facing each other.
+  Keep your elbows still and curl your hands to your shoulders with your thumbs up.
+  Lower slowly until your arms are straight.
+  + forearms
+reverse-curl | Reverse barbell curl | Reverse_Barbell_Curl | curl | barbell | forearms
+dumbbell-reverse-curl | Dumbbell reverse curl | Standing_Dumbbell_Reverse_Curl | curl | dumbbell | forearms
+cable-reverse-curl | Cable reverse curl | Reverse_Cable_Curl | curl | cable | forearms
+farmers-walk | Farmer's walk | - | carry | dumbbell | forearms
+  Stand between two heavy dumbbells, bend your knees and lift them with a flat back.
+  Stand tall with your shoulders down and your arms long at your sides.
+  Walk with short, steady steps for 20 to 40 metres.
+  Stop, then bend your knees to put the weights down.
+  + traps, abs, glutes
+suitcase-carry | Suitcase carry | - | carry | kettlebell | forearms
+  Pick up one kettlebell and hold it at your side like a suitcase.
+  Stand tall and keep your shoulders level, as if you held a weight in both hands.
+  Walk slowly for 20 to 40 metres without leaning.
+  Put it down with a flat back and repeat on the other side.
+  + abs, traps
+
+## Triceps
+cable-pushdown | Cable pushdown | Triceps_Pushdown | pushdown | cable
+rope-pushdown | Rope pushdown | Triceps_Pushdown_-_Rope_Attachment | pushdown | cable
+reverse-grip-pushdown | Reverse-grip pushdown | Reverse_Grip_Triceps_Pushdown | pushdown | cable
+band-pushdown | Band pushdown | - | pushdown | band | triceps
+  Fix a band above head height and hold it with your elbows beside your ribs.
+  Straighten your arms and push your hands down to your thighs.
+  Squeeze the backs of your arms for a second.
+  Let your hands rise slowly to chest height without moving your elbows.
+db-triceps | Overhead dumbbell extension | Standing_Dumbbell_Triceps_Extension | overhead-extension | dumbbell
+kettlebell-triceps-extension | Overhead kettlebell extension | Kettlebell_Overhead_Triceps_Extension | overhead-extension | kettlebell
+cable-overhead-extension | Overhead rope extension | Triceps_Overhead_Extension_with_Rope | cable-overhead-extension | cable
+skullcrusher | EZ-bar skullcrusher | EZ-Bar_Skullcrusher | skullcrusher | ez bar:barbell
+dumbbell-skullcrusher | Lying dumbbell extension | Lying_Dumbbell_Tricep_Extension | skullcrusher | dumbbell
+triceps-kickback | Triceps kickback | Tricep_Dumbbell_Kickback | triceps-kickback | dumbbell
+close-grip-bench-press | Close-grip bench press | Close-Grip_Barbell_Bench_Press | close-bench-press | barbell
+barbell-floor-press | Barbell floor press | Floor_Press | floor-press | barbell
+dumbbell-floor-press | Dumbbell floor press | Dumbbell_Floor_Press | floor-press | dumbbell
+bench-dip | Bench dip | Bench_Dips | bench-dip | body weight
+triceps-dip | Triceps dip | Dips_-_Triceps_Version | dip | body weight
+close-push-up | Close-grip push-up | Push-Ups_-_Close_Triceps_Position | close-push-up | body weight
+
+## Quads
+bw-squat | Air squat | Bodyweight_Squat | air-squat | body weight
+back-squat | Barbell back squat | Barbell_Squat | squat | barbell
+front-squat | Barbell front squat | Front_Barbell_Squat | front-squat | barbell
+overhead-squat | Overhead squat | Overhead_Squat | overhead-squat | barbell
+box-squat | Barbell box squat | Box_Squat | box-squat | barbell
+smith-squat | Smith machine squat | Smith_Machine_Squat | squat | smith machine:barbell
+goblet-squat | Dumbbell goblet squat | - | goblet-squat | dumbbell | quads
+  Hold a dumbbell upright against your chest with both hands under its top end.
+  Stand slightly wider than your hips with your toes turned out a little.
+  Sit down between your heels until your elbows reach the insides of your knees.
+  Push the floor away and stand up tall, keeping your chest lifted.
+  + glutes, hamstrings, abs
+kb-goblet-squat | Kettlebell goblet squat | Goblet_Squat | goblet-squat | kettlebell
+dumbbell-squat | Dumbbell squat | Dumbbell_Squat | dumbbell-squat | dumbbell
+sumo-squat | Dumbbell sumo squat | Plie_Dumbbell_Squat | sumo-squat | dumbbell
+kettlebell-sumo-squat | Kettlebell sumo squat | - | sumo-squat | kettlebell | adductors
+  Stand with your feet wide and your toes turned out, holding a kettlebell between your legs.
+  Bend your knees out over your toes and lower straight down.
+  Stop when your thighs are close to level, with your chest upright.
+  Push through your heels and squeeze your inner thighs as you stand.
+  + quads, glutes
+band-squat | Band squat | Squats_-_With_Bands | squat | band
+split-squat | Split squat | - | split-squat | body weight | quads
+  Stand in a long stride with your front foot flat and your back heel lifted.
+  Lower straight down until your back knee is just above the floor.
+  Keep most of your weight on your front foot and your chest tall.
+  Push through your front heel to rise. Finish all reps, then change legs.
+  + glutes, hamstrings
+dumbbell-split-squat | Dumbbell split squat | - | split-squat | dumbbell | quads
+  Hold two dumbbells at your sides and take a long stride forward.
+  Lift your back heel and lower straight down until your back knee nearly touches the floor.
+  Push through your front heel to rise without stepping.
+  Finish all reps, then change legs.
+  + glutes, hamstrings
+barbell-split-squat | Barbell split squat | - | barbell-split-squat | barbell | quads
+  Set a barbell across your upper back and take a long stride forward.
+  Lower straight down until your back knee is just above the floor.
+  Keep your chest up and your front heel flat.
+  Push through your front foot to rise. Finish all reps, then change legs.
+  + glutes, hamstrings
+  @ intermediate
+bulgarian-split-squat | Bulgarian split squat | - | bulgarian-split-squat | dumbbell | quads
+  Stand a long stride in front of a bench and rest the top of your back foot on it.
+  Hold a dumbbell at each side and lean forward slightly.
+  Lower until your front thigh is about level with the floor.
+  Drive through your front heel to stand. Finish all reps, then change legs.
+  + glutes, hamstrings
+  @ intermediate
+reverse-lunge | Reverse lunge | - | lunge | body weight | quads
+  Stand tall with your feet hip-width apart.
+  Step one foot back and lower until both knees are bent to about 90 degrees.
+  Keep your front heel down and your chest up.
+  Push through your front foot to return to standing, then change legs.
+  + glutes, hamstrings
+db-lunge | Dumbbell lunge | Dumbbell_Lunges | lunge | dumbbell | glutes
+dumbbell-reverse-lunge | Dumbbell reverse lunge | Dumbbell_Rear_Lunge | lunge | dumbbell
+bb-lunge | Barbell lunge | Barbell_Lunge | barbell-lunge | barbell | glutes
+walking-lunge | Walking lunge | Bodyweight_Walking_Lunge | walking-lunge | body weight
+step-up | Step-up | - | step-up | body weight | quads
+  Stand facing a sturdy box or step that is no higher than your knee.
+  Place one whole foot on it and lean forward slightly.
+  Push through that foot to stand up on the box, without pushing off the floor.
+  Lower yourself slowly. Finish all reps, then change legs.
+  + glutes, hamstrings
+dumbbell-step-up | Dumbbell step-up | Dumbbell_Step_Ups | step-up | dumbbell
+wall-sit | Wall sit | - | wall-sit | body weight | quads
+  Lean your back against a wall and walk your feet forward.
+  Slide down until your knees are bent to about 90 degrees and above your ankles.
+  Press your lower back into the wall and breathe steadily.
+  Hold for 20 to 60 seconds, then slide back up.
+  + glutes, calves
+pistol-squat | Pistol squat | - | pistol | body weight | quads
+  Stand on one leg with your arms and your other leg reaching forward.
+  Sit back and down slowly, keeping your heel flat.
+  Go as low as you can control. Hold a door frame for help if you need it.
+  Push through your whole foot to stand up without touching the other foot down.
+  + glutes, abs, hamstrings
+  @ expert
+jump-squat | Jump squat | Freehand_Jump_Squat | jump-squat | body weight
+box-jump | Box jump | Front_Box_Jump | box-jump | body weight | quads
+leg-press | Leg press | Leg_Press | leg-press | machine
+leg-extension | Leg extension | Leg_Extensions | leg-extension | machine
+
+## Hips and hamstrings
+bb-deadlift | Barbell deadlift | Barbell_Deadlift | deadlift | barbell | glutes
+sumo-deadlift | Sumo deadlift | Sumo_Deadlift | sumo-deadlift | barbell
+romanian-deadlift | Romanian deadlift | Romanian_Deadlift | hinge | barbell
+stiff-leg-deadlift | Stiff-leg deadlift | Stiff-Legged_Barbell_Deadlift | hinge | barbell
+smith-stiff-leg-deadlift | Smith machine stiff-leg deadlift | Smith_Machine_Stiff-Legged_Deadlift | hinge | smith machine:barbell
+db-rdl | Dumbbell Romanian deadlift | - | hinge | dumbbell | hamstrings
+  Stand with your feet hip-width apart and a dumbbell in front of each thigh.
+  Soften your knees and push your hips back as the weights slide down your legs.
+  Stop when your hamstrings feel tight or your back would start to round.
+  Drive your hips forward to stand tall, keeping the weights close to you.
+  + glutes, spine
+dumbbell-deadlift | Dumbbell deadlift | - | deadlift | dumbbell | glutes
+  Stand with a dumbbell just outside each foot.
+  Push your hips back and bend your knees until you can grip the handles with a flat back.
+  Push the floor away and stand up, keeping the weights close.
+  Lower them the same way, hips first.
+  + hamstrings, quads, spine
+band-deadlift | Band deadlift | - | hinge | band | hamstrings
+  Stand on the middle of a band and hold an end in each hand.
+  Push your hips back with a flat back until your hands pass your knees.
+  Squeeze your glutes and stand tall against the pull of the band.
+  Lower slowly, hips first.
+  + glutes, spine
+single-leg-deadlift | Single-leg deadlift | Kettlebell_One-Legged_Deadlift | single-leg-deadlift | kettlebell
+dumbbell-single-leg-deadlift | Dumbbell single-leg deadlift | - | single-leg-deadlift | dumbbell | hamstrings
+  Hold two dumbbells and stand on one leg with that knee slightly bent.
+  Tip forward from your hip as your other leg reaches straight back.
+  Stop when your body and back leg are level, with your hips square to the floor.
+  Pull yourself back up with your standing leg. Finish all reps, then change legs.
+  + glutes, spine, abs
+  @ intermediate
+kb-swing | Kettlebell swing | - | swing | kettlebell | glutes
+  Stand with your feet wider than your hips and a kettlebell a short step in front of you.
+  Hinge, grip it with both hands and swing it back high between your legs.
+  Snap your hips forward so the bell floats up to chest height with your arms relaxed.
+  Let it fall, wait until your arms touch your body, then hinge into the next rep.
+  + hamstrings, spine, delts
+  @ intermediate
+dumbbell-swing | Dumbbell swing | - | swing | dumbbell | glutes
+  Hold one end of a dumbbell with both hands and stand wider than your hips.
+  Push your hips back and let the dumbbell travel between your legs.
+  Snap your hips forward and let the weight float to chest height.
+  Hinge again as it falls. Your arms only guide it.
+  + hamstrings, spine, delts
+good-morning | Barbell good morning | Good_Morning | good-morning | barbell
+band-good-morning | Band good morning | Band_Good_Morning | good-morning | band
+cable-pull-through | Cable pull-through | Pull_Through | pull-through | cable
+band-pull-through | Band pull-through | - | pull-through | band | glutes
+  Fix a band low behind you and hold it between your legs, facing away.
+  Walk forward until it is tight, then push your hips back with a flat back.
+  Squeeze your glutes and stand tall, keeping your arms relaxed.
+  Let the band pull your hips back slowly.
+  + hamstrings, spine
+glute-bridge | Glute bridge | Butt_Lift_Bridge | bridge | body weight
+single-leg-glute-bridge | Single-leg glute bridge | Single_Leg_Glute_Bridge | single-leg-bridge | body weight
+hip-thrust | Barbell hip thrust | Barbell_Hip_Thrust | hip-thrust | barbell
+donkey-kick | Donkey kick | Glute_Kickback | donkey-kick | body weight
+cable-kickback | Cable kickback | One-Legged_Cable_Kickback | cable-kickback | cable
+leg-curl | Lying leg curl | Lying_Leg_Curls | leg-curl | machine
+cable-hip-adduction | Cable hip adduction | Cable_Hip_Adduction | leg-adduction | cable
+band-hip-adduction | Band hip adduction | Band_Hip_Adductions | leg-adduction | band
+machine-hip-adduction | Machine hip adduction | Thigh_Adductor | hip-abduction-seated | machine
+side-lunge | Side lunge | - | side-lunge | dumbbell | adductors
+  Hold a dumbbell at your chest and stand with your feet together.
+  Take a wide step to the side and sit back over that leg.
+  Keep the other leg straight and both feet flat.
+  Push off to return to the middle. Finish all reps, then change sides.
+  + quads, glutes
+machine-hip-abduction | Machine hip abduction | Thigh_Abductor | hip-abduction-seated | machine
+standing-leg-raise | Standing side leg raise | - | leg-abduction | body weight | abductors
+  Stand tall with your hands on your hips, or hold a wall for balance.
+  Lift one leg straight out to the side without leaning over.
+  Pause when you feel the outside of your hip working.
+  Lower slowly. Finish all reps, then change legs.
+  + glutes
+fire-hydrant | Fire hydrant | - | fire-hydrant | body weight | abductors
+  Kneel on all fours with your hands under your shoulders and your knees under your hips.
+  Keep your knee bent and lift one leg out to the side.
+  Stop before your hips start to turn, and pause.
+  Lower slowly. Finish all reps, then change sides.
+  + glutes, abs
+band-walk | Lateral band walk | Monster_Walk | band-walk | band:none
+
+## Calves
+calf-raise | Calf raise | - | calf | body weight | calves
+  Stand tall with your feet hip-width apart, near a wall if you need balance.
+  Press through the balls of your feet and lift your heels as high as you can.
+  Pause for a second at the top.
+  Lower slowly until your heels touch the floor.
+dumbbell-calf-raise | Dumbbell calf raise | Standing_Dumbbell_Calf_Raise | loaded-calf | dumbbell
+barbell-calf-raise | Barbell calf raise | Standing_Barbell_Calf_Raise | barbell-calf | barbell
+smith-calf-raise | Smith machine calf raise | Smith_Machine_Calf_Raise | barbell-calf | smith machine:barbell
+seated-calf-raise | Seated calf raise | Seated_Calf_Raise | seated-calf | machine
+barbell-seated-calf-raise | Barbell seated calf raise | Barbell_Seated_Calf_Raise | seated-calf | barbell
+band-calf-raise | Band calf raise | Calf_Raises_-_With_Bands | loaded-calf | band
+
+## Core
+crunch | Crunch | Crunches | crunch | body weight
+sit-up | Sit-up | Sit-Up | sit-up | body weight
+reverse-crunch | Reverse crunch | Reverse_Crunch | reverse-crunch | body weight
+leg-raise | Lying leg raise | - | leg-raise | body weight | abs
+  Lie on your back with your legs straight and your hands beside your hips.
+  Press your lower back into the floor.
+  Lift both legs until they point at the ceiling.
+  Lower them slowly, and stop before your lower back lifts.
+flutter-kick | Flutter kick | - | flutter-kick | body weight | abs
+  Lie on your back with your hands beside or under your hips.
+  Press your lower back down and lift both feet just off the floor.
+  Kick up and down with small, quick movements and straight legs.
+  Keep breathing. Raise your legs higher if your back starts to arch.
+  + quads
+v-up | V-up | Jackknife_Sit-Up | v-up | body weight
+dead-bug | Dead bug | Dead_Bug | dead-bug | body weight
+bicycle-crunch | Bicycle crunch | Air_Bike | bicycle | body weight
+heel-touch | Heel touch | Alternate_Heel_Touchers | heel-touch | body weight
+russian-twist | Russian twist | Russian_Twist | russian-twist | body weight
+dumbbell-russian-twist | Dumbbell Russian twist | - | russian-twist | dumbbell | abs
+  Sit with your knees bent, lean back slightly and lift your feet if you can.
+  Hold a dumbbell close to your chest with both hands.
+  Turn your ribs to one side and bring the weight beside your hip.
+  Turn to the other side with control. Move your chest, not only your arms.
+kettlebell-russian-twist | Kettlebell Russian twist | - | russian-twist | kettlebell | abs
+  Sit with your knees bent, lean back slightly and hold a kettlebell by its handle.
+  Brace your stomach and keep your chest tall.
+  Turn your ribs to one side and bring the bell beside your hip.
+  Turn slowly to the other side.
+hollow-hold | Hollow hold | - | hollow | body weight | abs
+  Lie on your back with your arms overhead and your legs straight.
+  Press your lower back flat into the floor.
+  Lift your shoulders and legs a little way off the floor.
+  Hold for 15 to 40 seconds. Bend your knees if your back lifts.
+  @ intermediate
+plank | Plank | Plank | plank | body weight
+side-plank | Side plank | Side_Bridge | side-plank | body weight
+bird-dog | Bird dog | - | bird-dog | body weight | spine
+  Kneel on all fours with your hands under your shoulders and your knees under your hips.
+  Brace your stomach, then reach one arm forward and the opposite leg back.
+  Hold for two seconds without letting your lower back sag.
+  Return slowly and change sides.
+  + abs, glutes
+bear-crawl | Bear crawl | - | bear-crawl | body weight | abs
+  Start on all fours and lift your knees a few centimetres off the floor.
+  Move your right hand and left foot forward together, then the other pair.
+  Take small steps and keep your back level.
+  Crawl for 10 to 20 metres.
+  + serratus anterior, delts, quads
+hanging-leg-raise | Hanging leg raise | Hanging_Leg_Raise | hanging-leg-raise | body weight
+hanging-knee-raise | Hanging knee raise | - | hanging-knee-raise | body weight | abs
+  Hang from a bar with your hands slightly wider than your shoulders.
+  Pull your shoulders down away from your ears.
+  Lift your knees towards your chest and curl your hips up at the top.
+  Lower your legs slowly without swinging.
+  + forearms
+barbell-rollout | Barbell rollout | Barbell_Ab_Rollout_-_On_Knees | rollout | barbell
+cable-crunch | Kneeling cable crunch | Cable_Crunch | cable-crunch | cable
+cable-woodchop | Cable woodchop | Standing_Cable_Wood_Chop | woodchop | cable
+band-woodchop | Band woodchop | - | woodchop | band | abs
+  Fix a band above head height and stand side-on to it with your feet wide.
+  Hold the end with both hands and long arms.
+  Pull down and across to your opposite hip, turning your chest and hips together.
+  Return slowly. Finish all reps, then change sides.
+  + serratus anterior, delts
+pallof-press | Pallof press | Pallof_Press | pallof-press | cable
+band-pallof-press | Band Pallof press | - | pallof-press | band | abs
+  Fix a band at chest height and stand side-on to it.
+  Hold the end at your chest with both hands and step out until it is tight.
+  Press your hands straight forward without letting the band turn you.
+  Hold for two seconds, then bring your hands back. Change sides after each set.
+dumbbell-side-bend | Dumbbell side bend | Dumbbell_Side_Bend | side-bend | dumbbell
+kettlebell-side-bend | Kettlebell side bend | - | side-bend | kettlebell | abs
+  Stand tall with a kettlebell in one hand and your other hand behind your head.
+  Slide the bell down the side of your leg without leaning forward.
+  Use the opposite side of your waist to pull yourself upright.
+  Finish all reps, then change sides.
+
+## Cardio
+burpee | Burpee | Burpees | burpee | body weight
+jumping-jack | Jumping jack | Jumping_Jacks | jumping-jack | body weight
+mountain-climber | Mountain climber | Mountain_Climbers | mountain-climber | body weight | cardiovascular system
+march | High-knee march | - | march | body weight | cardiovascular system
+  Stand tall with your feet hip-width apart.
+  Lift one knee to hip height as the opposite arm drives forward.
+  Put that foot down softly and change sides.
+  Keep a steady rhythm and an upright chest.
+  + quads, abs
+high-knees | High knees | High_Knees | march | body weight
+running | Running | Running_Outdoor | run | body weight
+sprint | Sprint | Sprints | run | body weight
+jump-rope | Jump rope | Rope_Jumping | jump-rope | body weight
+skater | Skater jump | - | skater | body weight | cardiovascular system
+  Stand on one leg with a slight bend in your knee.
+  Push off sideways and land softly on your other foot.
+  Let the free leg swing behind you as your hips sit back.
+  Hold your balance for a moment, then jump the other way.
+  + glutes, abductors, quads
+stationary-bike | Stationary bike | Bicycling_Stationary | bike | machine
+rowing-machine | Rowing machine | Rowing_Stationary | rowing-machine | machine:cable
+battle-ropes | Battle ropes | Battling_Ropes | battle-rope | other:cable
+
+## Power
+power-clean | Power clean | Power_Clean | clean | barbell
+clean-and-press | Clean and press | Clean_and_Press | clean-and-press | barbell
+power-snatch | Power snatch | Power_Snatch | snatch | barbell
+dumbbell-clean | Dumbbell clean | Dumbbell_Clean | clean | dumbbell
+dumbbell-clean-and-press | Dumbbell clean and press | - | clean-and-press | dumbbell | delts
+  Stand with a dumbbell in each hand just outside your legs.
+  Push your hips back until the weights are below your knees, with a flat back.
+  Stand up fast and turn the dumbbells up to your shoulders with soft knees.
+  Press them overhead, then lower them in two steps: shoulders, then thighs.
+  + glutes, quads, triceps
+  @ intermediate
+kettlebell-snatch | One-arm kettlebell snatch | One-Arm_Kettlebell_Snatch | one-arm-snatch | kettlebell
+dumbbell-snatch | One-arm dumbbell snatch | - | one-arm-snatch | dumbbell | delts
+  Stand over a dumbbell with your feet wider than your hips.
+  Hinge and grip it with one hand, keeping your back flat.
+  Stand up fast and pull the weight close to your body.
+  Punch it overhead with a straight arm, stand tall, then lower it to the floor.
+  + glutes, hamstrings, traps
+  @ intermediate
+barbell-thruster | Barbell thruster | - | thruster | barbell | quads
+  Hold a barbell across the front of your shoulders with high elbows.
+  Squat until your thighs are at least level with the floor.
+  Drive up fast and use that speed to press the bar overhead.
+  Lower the bar to your shoulders and go straight into the next squat.
+  + delts, glutes, triceps
+  @ intermediate
+dumbbell-thruster | Dumbbell thruster | - | thruster | dumbbell | quads
+  Hold two dumbbells at your shoulders with your feet slightly wider than your hips.
+  Squat until your thighs are about level with the floor.
+  Stand up fast and press the dumbbells overhead in one movement.
+  Lower them to your shoulders as you start the next squat.
+  + delts, glutes, triceps
+
+## Mobility
+cat-cow | Cat-cow | Cat_Stretch | cat-cow | body weight
+childs-pose | Child's pose | Childs_Pose | childs-pose | body weight
+cobra-stretch | Cobra stretch | - | cobra | body weight | abs
+  Lie face down with your hands on the floor beside your chest.
+  Press lightly through your hands and lift your chest, keeping your hips down.
+  Draw your shoulders away from your ears.
+  Hold for 15 to 30 seconds while breathing slowly. Stop if your lower back hurts.
+  + spine
+toe-touch | Standing toe touch | Standing_Toe_Touches | forward-fold | body weight
+seated-forward-fold | Seated forward fold | - | seated-forward-fold | body weight | hamstrings
+  Sit on the floor with your legs straight in front of you.
+  Sit tall, then fold forward from your hips.
+  Reach towards your feet without forcing it.
+  Hold for 20 to 40 seconds and sink a little deeper with each breath out.
+  + spine, calves
+hip-flexor-stretch | Half-kneeling hip flexor stretch | - | hip-flexor-stretch | body weight | quads
+  Kneel on one knee with your other foot flat in front of you.
+  Tuck your hips under and squeeze the glute of your back leg.
+  Shift forward slightly until you feel a stretch at the front of your hip.
+  Hold for 20 to 40 seconds, then change sides.
+  + glutes
+butterfly-stretch | Butterfly stretch | - | butterfly-stretch | body weight | adductors
+  Sit tall with the soles of your feet together and your knees out to the sides.
+  Hold your ankles and bring your heels a comfortable distance from you.
+  Lean forward from your hips and let your knees sink.
+  Hold for 20 to 40 seconds without bouncing.
+quad-stretch | Standing quad stretch | - | quad-stretch | body weight | quads
+  Stand on one leg, holding a wall if you need balance.
+  Bend your other knee and take hold of that ankle behind you.
+  Keep your knees close together and push your hips forward gently.
+  Hold for 20 to 40 seconds, then change legs.
+calf-stretch | Wall calf stretch | Calf_Stretch_Hands_Against_Wall | calf-stretch | body weight
+chest-stretch | Standing chest stretch | - | chest-stretch | body weight | pectorals
+  Stand tall and clasp your hands behind your lower back.
+  Straighten your arms and draw your shoulder blades together.
+  Lift your chest and your hands slightly until you feel a stretch.
+  Hold for 15 to 30 seconds while breathing slowly.
+  + delts
+shoulder-stretch | Cross-body shoulder stretch | Shoulder_Stretch | shoulder-stretch | body weight
+triceps-stretch | Overhead triceps stretch | Triceps_Stretch | triceps-stretch | body weight
+side-stretch | Standing side stretch | Standing_Lateral_Stretch | side-stretch | body weight
+torso-twist | Standing torso twist | - | torso-twist | body weight | abs
+  Stand with your feet hip-width apart and your elbows bent at chest height.
+  Turn your chest to one side while your hips keep facing forward.
+  Return to the middle and turn to the other side.
+  Move slowly at first and turn a little further each time.
+  + spine
+neck-tilt | Side neck stretch | Side_Neck_Stretch | neck-tilt | body weight
+chin-to-chest | Chin-to-chest stretch | Chin_To_Chest_Stretch | neck-nod | body weight
