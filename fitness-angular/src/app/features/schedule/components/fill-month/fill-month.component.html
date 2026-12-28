@@ -1,0 +1,101 @@
+<dialog #dialog aria-labelledby="fill-title" (click)="onDialogClick($event)">
+  <form method="dialog" *ngIf="periods.length" (submit)="$event.preventDefault(); fill()">
+    <div class="top">
+      <h2 id="fill-title">Fill the month</h2>
+      <button type="button" class="btn btn-icon" (click)="close()" aria-label="Close">
+        <app-icon name="close"></app-icon>
+      </button>
+    </div>
+
+    <fieldset>
+      <legend>Routine</legend>
+      <div class="chips">
+        <button
+          *ngFor="let item of routines"
+          type="button"
+          class="chip"
+          [attr.aria-pressed]="item.id === routine"
+          (click)="chooseRoutine(item.id)"
+        >
+          {{ item.label }}
+        </button>
+      </div>
+    </fieldset>
+
+    <ng-container *ngIf="routine !== 'plan'">
+      <fieldset>
+        <legend>Goal</legend>
+        <div class="chips">
+          <button
+            *ngFor="let item of goals"
+            type="button"
+            class="chip"
+            [attr.aria-pressed]="item === goal"
+            (click)="goal = item"
+          >
+            {{ item.label }}
+          </button>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Where you train</legend>
+        <div class="chips">
+          <button
+            *ngFor="let item of places"
+            type="button"
+            class="chip"
+            [attr.aria-pressed]="item.id === place"
+            (click)="place = item.id"
+          >
+            {{ item.label }}
+          </button>
+        </div>
+      </fieldset>
+    </ng-container>
+
+    <fieldset>
+      <legend>Training days</legend>
+      <div class="week">
+        <button
+          *ngFor="let name of weekdayNames; let i = index"
+          type="button"
+          class="chip"
+          [attr.aria-pressed]="weekdays.has(i)"
+          (click)="toggleWeekday(i)"
+        >
+          {{ name }}
+        </button>
+      </div>
+    </fieldset>
+
+    <div class="when">
+      <fieldset>
+        <legend>Month</legend>
+        <div class="chips">
+          <button
+            *ngFor="let item of periods; let i = index"
+            type="button"
+            class="chip"
+            [attr.aria-pressed]="i === period"
+            (click)="choosePeriod(i)"
+          >
+            {{ item.label }}
+          </button>
+        </div>
+      </fieldset>
+      <label>
+        <span>Start time</span>
+        <input class="field" type="time" required [value]="time" #start (change)="time = start.value || time" />
+      </label>
+    </div>
+
+    <label class="keep" *ngIf="taken">
+      <input type="checkbox" [checked]="replace" #box (change)="replace = box.checked; count()" />
+      Replace the {{ taken }} {{ taken === 1 ? 'workout' : 'workouts' }} already on these days. Any you have started stay.
+    </label>
+
+    <button type="submit" class="btn btn-primary" [disabled]="!days.length">
+      {{ days.length ? 'Add ' + days.length + (days.length === 1 ? ' workout' : ' workouts') : 'No free days chosen' }}
+    </button>
+  </form>
+</dialog>

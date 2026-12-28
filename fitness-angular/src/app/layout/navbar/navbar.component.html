@@ -1,51 +1,34 @@
-<mat-toolbar class="navbar">
-  <a routerLink="/" class="logo-link" (click)="closeMenu()">
-    <img src="assets/images/Logo.png" alt="Fitness App" class="logo" />
-    <span class="brand-name">FitApp</span>
+<header class="navbar container">
+  <a routerLink="/" class="brand" (click)="closeMenu()" aria-label="FitApp, home">
+    <svg viewBox="0 0 34 20" aria-hidden="true">
+      <path d="M2 7v6M7 3v14M12 10h10M27 3v14M32 7v6" />
+    </svg>
+    FitApp
   </a>
 
-  <span class="spacer"></span>
-
   <nav id="primary-nav" class="nav-links" [class.open]="menuOpen" aria-label="Primary">
-    <a
-      routerLink="/"
-      routerLinkActive="active"
-      [routerLinkActiveOptions]="{ exact: true }"
-      class="nav-link"
-      (click)="closeMenu()"
-    >Home</a>
-    <a href="#exercises" class="nav-link" (click)="closeMenu()">Exercises</a>
-
-    <div class="theme-toggle-wrap mobile-only" [matTooltip]="(themeService.isDark$ | async) ? 'Switch to Light Mode' : 'Switch to Dark Mode'">
-      <mat-icon class="theme-icon">{{ (themeService.isDark$ | async) ? 'dark_mode' : 'light_mode' }}</mat-icon>
-      <mat-slide-toggle
-        [checked]="(themeService.isDark$ | async) ?? false"
-        (change)="toggleTheme()"
-        color="warn"
-        aria-label="Toggle dark mode"
-      ></mat-slide-toggle>
-    </div>
+    <a routerLink="/" fragment="exercises" class="nav-link" (click)="closeMenu()">Exercises</a>
+    <a routerLink="/coach" routerLinkActive="active" class="nav-link" (click)="closeMenu()">Form coach</a>
+    <a routerLink="/plan" routerLinkActive="active" class="nav-link" (click)="closeMenu()">Week plan</a>
+    <a routerLink="/schedule" routerLinkActive="active" class="nav-link" (click)="closeMenu()">Schedule</a>
   </nav>
 
-  <div class="theme-toggle-wrap desktop-only" [matTooltip]="(themeService.isDark$ | async) ? 'Switch to Light Mode' : 'Switch to Dark Mode'">
-    <mat-icon class="theme-icon">{{ (themeService.isDark$ | async) ? 'dark_mode' : 'light_mode' }}</mat-icon>
-    <mat-slide-toggle
-      [checked]="(themeService.isDark$ | async) ?? false"
-      (change)="toggleTheme()"
-      color="warn"
-      aria-label="Toggle dark mode"
-    ></mat-slide-toggle>
+  <div class="actions">
+    <button type="button" class="btn search" (click)="openSearch.emit()" aria-label="Search the app">
+      <app-icon name="search"></app-icon>
+      <span class="search-label">Search</span>
+      <kbd>Ctrl K</kbd>
+    </button>
+    <app-theme-menu></app-theme-menu>
+    <button
+      type="button"
+      class="btn btn-icon menu-toggle"
+      (click)="toggleMenu()"
+      [attr.aria-expanded]="menuOpen"
+      aria-controls="primary-nav"
+      aria-label="Menu"
+    >
+      <app-icon [name]="menuOpen ? 'close' : 'menu'"></app-icon>
+    </button>
   </div>
-
-  <button
-    mat-icon-button
-    type="button"
-    class="menu-toggle"
-    (click)="toggleMenu()"
-    [attr.aria-expanded]="menuOpen"
-    aria-controls="primary-nav"
-    aria-label="Toggle navigation menu"
-  >
-    <mat-icon>{{ menuOpen ? 'close' : 'menu' }}</mat-icon>
-  </button>
-</mat-toolbar>
+</header>

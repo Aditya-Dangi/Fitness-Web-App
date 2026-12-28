@@ -1,0 +1,20 @@
+<section class="container" aria-labelledby="plan-title">
+  <h2 id="plan-title">Say what you want.<br />Get your week.</h2>
+  <form (submit)="$event.preventDefault(); start(goal.value)">
+    <input
+      class="field"
+      type="text"
+      maxlength="400"
+      [formControl]="goal"
+      aria-label="Your training goal"
+      placeholder="Describe your goal, your kit, anything that hurts"
+      autocomplete="off"
+    />
+    <button type="submit" class="btn btn-primary">Plan my week</button>
+  </form>
+  <div class="chips" role="group" aria-label="Example goals">
+    <button *ngFor="let example of examples" type="button" class="chip" (click)="start(example)">
+      {{ example }}
+    </button>
+  </div>
+</section>

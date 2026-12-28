@@ -1,0 +1,32 @@
+<button
+  #button
+  type="button"
+  class="btn btn-icon"
+  aria-label="Colour theme"
+  aria-haspopup="menu"
+  aria-controls="theme-menu"
+  [attr.aria-expanded]="open"
+  (click)="toggle()"
+>
+  <app-icon name="palette"></app-icon>
+</button>
+
+<div id="theme-menu" class="menu" role="menu" aria-label="Colour theme" *ngIf="open">
+  <button
+    *ngFor="let theme of themes; let i = index"
+    #item
+    type="button"
+    role="menuitemradio"
+    tabindex="-1"
+    [style.animation-delay.ms]="i * 28"
+    [attr.aria-checked]="(themeService.choice$ | async) === theme.id"
+    (click)="choose(theme.id)"
+    (keydown)="onKeydown($event, i)"
+  >
+    <!-- data-theme gives the swatch the colours of the theme it stands for. -->
+    <span class="swatch" [attr.data-theme]="theme.id" *ngIf="theme.id !== 'system'; else system"></span>
+    <ng-template #system><app-icon name="monitor" class="system"></app-icon></ng-template>
+    {{ theme.label }}
+    <app-icon name="check" class="check"></app-icon>
+  </button>
+</div>

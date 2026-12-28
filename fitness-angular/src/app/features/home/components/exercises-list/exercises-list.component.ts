@@ -1,49 +1,28 @@
-import { Component, OnInit, OnDestroy } from '@angular/core';
-import { AsyncPipe, NgFor, NgIf } from '@angular/common';
-import { MatIconModule } from '@angular/material/icon';
-import { MatPaginatorModule, PageEvent } from '@angular/material/paginator';
-import { Subject } from 'rxjs';
-import { takeUntil } from 'rxjs/operators';
+import { Component, EventEmitter, Output } from '@angular/core';
+import { AsyncPipe, NgFor, NgIf, PercentPipe } from '@angular/common';
+import { MeaningSearch } from '../../../../core/ai/meaning-search';
 import { ExerciseService } from '../../../../core/services/exercise.service';
+import { describeQuery } from '../../../../core/data/muscles';
 import { Exercise } from '../../../../core/models/exercise.model';
-import { LoaderComponent } from '../../../../shared/components/loader/loader.component';
 import { ExerciseCardComponent } from '../../../../shared/components/exercise-card/exercise-card.component';
 
 @Component({
   selector: 'app-exercises-list',
   standalone: true,
-  imports: [NgIf, NgFor, AsyncPipe, MatIconModule, MatPaginatorModule, LoaderComponent, ExerciseCardComponent],
+  imports: [NgIf, NgFor, AsyncPipe, PercentPipe, ExerciseCardComponent],
   templateUrl: './exercises-list.component.html',
   styleUrls: ['./exercises-list.component.scss'],
 })
-export class ExercisesListComponent implements OnInit, OnDestroy {
-  pageSize = 6;
-  pageIndex = 0;
+export class ExercisesListComponent {
+  /** The exercise being pointed at, or null when none is. */
+  @Output() preview = new EventEmitter<Exercise | null>();
 
-  private destroy$ = new Subject<void>();
+  readonly placeholders = Array.from({ length: 6 }, (_, i) => i);
+  readonly describeQuery = describeQuery;
 
-  constructor(readonly exerciseService: ExerciseService) {}
+  constructor(readonly exerciseService: ExerciseService, readonly meaning: MeaningSearch) {}
 
-  ngOnInit(): void {
-    // Reset pagination whenever new exercises are loaded
-    this.exerciseService.exercises$
-      .pipe(takeUntil(this.destroy$))
-      .subscribe(() => (this.pageIndex = 0));
-  }
-
-  getPagedExercises(exercises: Exercise[]): Exercise[] {
-    const start = this.pageIndex * this.pageSize;
-    return exercises.slice(start, start + this.pageSize);
-  }
-
-  onPageChange(event: PageEvent): void {
-    this.pageIndex = event.pageIndex;
-    this.pageSize = event.pageSize;
-    document.getElementById('exercises')?.scrollIntoView({ behavior: 'smooth' });
-  }
-
-  ngOnDestroy(): void {
-    this.destroy$.next();
-    this.destroy$.complete();
+  trackById(_: number, exercise: Exercise): string {
+    return exercise.id;
   }
 }

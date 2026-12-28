@@ -1,0 +1,313 @@
+:host {
+  display: block;
+  // The footer's own margin is enough below a full-height page.
+  margin-bottom: calc(var(--section) * -1);
+}
+
+.page {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: var(--space-7);
+  align-items: center;
+  min-height: calc(100vh - var(--header-height));
+  padding-block: var(--space-5);
+
+  &.live {
+    display: block;
+  }
+}
+
+h1 {
+  font-size: clamp(3rem, 1.4rem + 6.6vw, 7rem);
+  font-weight: 750;
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+
+.lead {
+  margin-block: var(--space-5) var(--space-6);
+  max-width: 42ch;
+}
+
+.groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-5);
+  margin-bottom: var(--space-4);
+
+  button {
+    padding: 10px 0;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    background: none;
+    color: var(--text-secondary);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:hover {
+      color: var(--text-color);
+    }
+
+    &[aria-pressed='true'] {
+      border-color: var(--primary);
+      color: var(--text-color);
+    }
+  }
+}
+
+.setup {
+  margin-block: var(--space-4) var(--space-5);
+  font-weight: 560;
+}
+
+.start {
+  min-height: 58px;
+  padding-inline: 28px;
+  font-size: 1.125rem;
+}
+
+.hint {
+  margin-top: var(--space-3);
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+}
+
+.error {
+  margin-top: var(--space-4);
+  color: var(--primary-text);
+  font-weight: 560;
+}
+
+.figure {
+  height: min(82vh, 860px);
+}
+
+// --- Live view ----------------------------------------------------------------
+.stage {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  visibility: hidden;
+
+  &.shown {
+    // Width of the figure that copies the visitor, beside the video.
+    --twin: 36%;
+    position: relative;
+    width: 100%;
+    height: calc(100vh - var(--header-height) - 48px);
+    height: calc(100svh - var(--header-height) - 48px);
+    border-radius: var(--radius-md);
+    background: #0a0e11;
+    color: #fff;
+    visibility: visible;
+  }
+}
+
+.twin {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: var(--twin);
+  background: var(--card-bg);
+  color: var(--text-color);
+}
+
+.mirror {
+  position: absolute;
+  inset: 0 var(--twin) 0 0;
+  transform: scaleX(-1);
+
+  video,
+  canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  video {
+    opacity: 0.82;
+  }
+}
+
+.readout {
+  position: absolute;
+  top: 20px;
+  left: 28px;
+  display: grid;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.65);
+
+  .count {
+    font-size: clamp(7rem, 24vh, 17rem);
+    font-weight: 840;
+    line-height: 0.82;
+    letter-spacing: -0.05em;
+  }
+
+  .label {
+    margin-top: 14px;
+    font-size: 1.25rem;
+    font-weight: 620;
+  }
+}
+
+.depth {
+  position: absolute;
+  top: 28px;
+  right: calc(var(--twin) + 28px);
+  bottom: 112px;
+  width: 10px;
+  overflow: hidden;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.22);
+
+  span {
+    display: block;
+    height: 100%;
+    background: var(--live);
+    transform-origin: top;
+  }
+}
+
+.cue {
+  position: absolute;
+  left: 28px;
+  bottom: 28px;
+  max-width: min(34%, 24ch);
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--live);
+  color: #1c0a05;
+  font-size: clamp(1.25rem, 2.6vw, 2rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+
+  &.good {
+    background: #5cc9b2;
+    color: #04211b;
+  }
+}
+
+.controls {
+  position: absolute;
+  right: calc(var(--twin) + 28px);
+  bottom: 28px;
+  display: flex;
+  gap: var(--space-2);
+
+  .btn-icon {
+    border-color: rgba(255, 255, 255, 0.5);
+    background: rgba(10, 14, 17, 0.72);
+    color: #fff;
+  }
+}
+
+// --- Summary --------------------------------------------------------------------
+.results {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: start;
+  gap: var(--space-5) var(--space-7);
+  margin-block: var(--space-6);
+
+  .big {
+    grid-column: 1 / -1;
+
+    dd {
+      color: var(--primary-text);
+      font-size: clamp(7rem, 20vw, 13rem);
+      font-weight: 850;
+      font-stretch: 118%;
+      line-height: 0.85;
+      letter-spacing: -0.05em;
+    }
+  }
+
+  div {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  dt {
+    color: var(--text-secondary);
+  }
+
+  dd {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 720;
+    line-height: 1.15;
+  }
+}
+
+.again {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}
+
+// Beside the controls there is no room for a long tip.
+@media (max-width: 1280px) {
+  .cue {
+    bottom: 100px;
+    max-width: calc(100% - var(--twin) - 96px);
+  }
+}
+
+@media (max-width: 860px) {
+  .page {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+    padding-top: var(--space-6);
+  }
+
+  .figure {
+    height: 56vh;
+  }
+
+  .stage.shown {
+    --twin: 0px;
+    width: auto;
+    margin-inline: calc(var(--gutter) * -1);
+    border-radius: 0;
+  }
+
+  .readout {
+    left: 18px;
+  }
+
+  .twin {
+    inset: 18px 42px auto auto;
+    z-index: 1;
+    width: 34vw;
+    height: 27vh;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+  }
+
+  .depth {
+    right: 18px;
+    bottom: 190px;
+  }
+
+  .cue {
+    right: 18px;
+    bottom: 92px;
+    left: 18px;
+    max-width: none;
+  }
+
+  .controls {
+    right: 18px;
+    bottom: 22px;
+    left: 18px;
+
+    .btn-primary {
+      flex: 1;
+    }
+  }
+}

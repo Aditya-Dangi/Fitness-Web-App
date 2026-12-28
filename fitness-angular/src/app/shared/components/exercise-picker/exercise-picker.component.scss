@@ -1,0 +1,61 @@
+:host {
+  display: block;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 620;
+}
+
+ul {
+  max-height: 460px;
+  margin: 6px 0 0;
+  padding: 0;
+  overflow-y: auto;
+  border-radius: var(--radius-sm);
+  background: var(--card-bg);
+  box-shadow: inset 0 0 0 1px var(--border-color);
+  list-style: none;
+}
+
+button {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  padding: 6px 14px 6px 6px;
+  border: 0;
+  background: none;
+  color: var(--text-secondary);
+  text-align: left;
+  line-height: 1.3;
+
+  &:hover {
+    color: var(--primary-text);
+  }
+
+  &:focus-visible {
+    outline-offset: -2px;
+  }
+
+  strong {
+    display: block;
+    color: var(--text-color);
+    font-weight: 660;
+  }
+}
+
+.more {
+  display: block;
+  min-height: 48px;
+  padding-inline: 14px;
+  color: var(--text-color);
+  font-weight: 620;
+}
+
+.none {
+  padding: 14px;
+  color: var(--text-secondary);
+}

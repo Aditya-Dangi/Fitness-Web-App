@@ -1,0 +1,248 @@
+:host {
+  display: block;
+}
+
+h2 {
+  font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.4rem);
+}
+
+label {
+  font-weight: 600;
+
+  > span {
+    display: block;
+    margin-bottom: 6px;
+  }
+}
+
+.field {
+  min-height: 48px;
+  padding: 10px 14px;
+  font-weight: 500;
+}
+
+.head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}
+
+.about {
+  margin-block: var(--space-4);
+  color: var(--text-secondary);
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+// --- Exercises ------------------------------------------------------------------
+.exercises li {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-3);
+  padding-block: var(--space-3);
+  border-top: 1px solid var(--border-color);
+
+  a {
+    color: inherit;
+    font-size: 1.0625rem;
+    font-weight: 660;
+    line-height: 1.25;
+    text-decoration-color: var(--border-color);
+    text-underline-offset: 4px;
+
+    &:hover {
+      color: var(--primary-text);
+    }
+  }
+
+  &.done a {
+    color: var(--text-secondary);
+    text-decoration: line-through;
+  }
+}
+
+app-exercise-figure {
+  border-radius: var(--radius-sm);
+  background: var(--card-bg);
+}
+
+.body {
+  grid-column: 2;
+}
+
+.dose {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+
+  input,
+  select {
+    height: 36px;
+    padding: 0 8px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    background: var(--card-bg);
+    font-weight: 600;
+
+    &:hover {
+      border-color: var(--text-secondary);
+    }
+  }
+
+  input {
+    width: 52px;
+  }
+
+  .reps {
+    width: 104px;
+  }
+
+  label {
+    color: var(--text-secondary);
+    font-size: 0.9375rem;
+    font-weight: 500;
+  }
+
+  select {
+    margin-left: 4px;
+    color: var(--text-color);
+  }
+}
+
+.order {
+  display: flex;
+  margin: 4px 0 0 -10px;
+
+  button {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 36px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--text-secondary);
+
+    &:hover:not(:disabled) {
+      color: var(--primary-text);
+    }
+
+    &:disabled {
+      opacity: 0.35;
+      cursor: default;
+    }
+  }
+}
+
+.tick {
+  grid-column: 3;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: transparent;
+
+  &:hover {
+    border-color: var(--good);
+  }
+
+  &[aria-checked='true'] {
+    border-color: var(--good);
+    background: var(--good);
+    color: var(--surface-color);
+  }
+}
+
+// --- Adding ----------------------------------------------------------------------
+.add {
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--border-color);
+}
+
+.note {
+  display: block;
+  margin-top: var(--space-5);
+
+  textarea {
+    display: block;
+    resize: vertical;
+  }
+}
+
+.finish {
+  width: 100%;
+  margin-top: var(--space-5);
+}
+
+.reuse {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--border-color);
+}
+
+.send {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: var(--space-2);
+}
+
+.remove {
+  border-color: transparent;
+  color: var(--primary-text);
+}
+
+// --- Empty day ---------------------------------------------------------------------
+.starters {
+  margin-block: var(--space-5);
+  border-bottom: 1px solid var(--border-color);
+
+  button {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--space-4);
+    width: 100%;
+    padding: 14px 0;
+    border: 0;
+    border-top: 1px solid var(--border-color);
+    background: none;
+    text-align: left;
+
+    strong {
+      font-size: 1.1875rem;
+      font-weight: 660;
+      transition: font-stretch 0.35s var(--ease-out);
+    }
+
+    span {
+      color: var(--text-secondary);
+      font-size: 0.9375rem;
+      white-space: nowrap;
+    }
+
+    &:hover strong {
+      color: var(--primary-text);
+      font-stretch: 112%;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .exercises li {
+    grid-template-columns: 64px minmax(0, 1fr) auto;
+  }
+}

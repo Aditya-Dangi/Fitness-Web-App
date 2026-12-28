@@ -1,0 +1,126 @@
+<div class="container page" [class.live]="stage === 'live'">
+  <section class="intro" *ngIf="stage !== 'live'">
+    <ng-container *ngIf="stage !== 'done'; else summary">
+      <h1>Form coach</h1>
+      <p class="lead">
+        Prop up your phone or laptop and start. The figure copies you as you move, your reps are counted and
+        your form is checked. It all happens on this device; the video is never uploaded.
+      </p>
+
+      <div class="groups" role="group" aria-label="Kind of exercise">
+        <button
+          *ngFor="let group of groups"
+          type="button"
+          [attr.aria-pressed]="group.name === exercise.group"
+          [disabled]="stage === 'loading'"
+          (click)="choose(group.exercises[0])"
+        >
+          {{ group.name }}
+        </button>
+      </div>
+      <ng-container *ngFor="let group of groups">
+        <div *ngIf="group.name === exercise.group" class="chips" role="group" aria-label="Exercise">
+          <button
+            *ngFor="let item of group.exercises"
+            type="button"
+            class="chip"
+            [attr.aria-pressed]="item === exercise"
+            [disabled]="stage === 'loading'"
+            (click)="choose(item)"
+          >
+            {{ item.name }}
+          </button>
+        </div>
+      </ng-container>
+      <p class="setup">{{ exercise.setup }}</p>
+
+      <button type="button" class="btn btn-primary start" [disabled]="stage === 'loading'" (click)="start()">
+        <app-icon name="camera"></app-icon>
+        {{ stage === 'loading' ? 'Getting ready…' : 'Start camera' }}
+      </button>
+      <p class="hint" role="status" *ngIf="stage === 'loading'">
+        The first start downloads the pose model, so it can take a few seconds.
+      </p>
+      <p class="error" role="alert" *ngIf="error">{{ error }}</p>
+    </ng-container>
+
+    <ng-template #summary>
+      <h1>{{ frame?.reps ? 'Set done' : exercise.hold ? 'No time held yet' : 'No full reps yet' }}</h1>
+      <p class="lead" *ngIf="!frame?.reps">{{ exercise.setup }} Then try again, slowly.</p>
+      <dl class="results" *ngIf="frame?.reps">
+        <div class="big">
+          <dt>{{ exercise.name }} {{ exercise.hold ? 'seconds' : 'reps' }}</dt>
+          <dd>{{ frame?.reps }}</dd>
+        </div>
+        <div>
+          <dt>With clean form</dt>
+          <dd>{{ frame?.clean }}</dd>
+        </div>
+        <div *ngIf="!exercise.hold">
+          <dt>Stopped short</dt>
+          <dd>{{ frame?.short }}</dd>
+        </div>
+        <div *ngIf="averageTempo !== null">
+          <dt>Average rep</dt>
+          <dd>{{ averageTempo | number: '1.1-1' }} s</dd>
+        </div>
+      </dl>
+      <div class="again">
+        <button type="button" class="btn btn-primary" (click)="start()">Do another set</button>
+        <button type="button" class="btn" (click)="stage = 'setup'">Change exercise</button>
+      </div>
+    </ng-template>
+  </section>
+
+  <div class="figure" *ngIf="stage !== 'live'">
+    <app-body-canvas
+      [primary]="exercise.regions"
+      [move]="exercise.moves[0]"
+      [load]="exercise.load"
+      [yaw]="yaw"
+      [label]="'Figure demonstrating a ' + exercise.name.toLowerCase()"
+    ></app-body-canvas>
+  </div>
+
+  <!-- Kept in the page so the camera can attach before the live view appears. -->
+  <section class="stage" [class.shown]="stage === 'live'" [attr.aria-hidden]="stage !== 'live'">
+    <div class="mirror">
+      <video #video playsinline muted></video>
+      <canvas #overlay aria-hidden="true"></canvas>
+    </div>
+
+    <ng-container *ngIf="stage === 'live'">
+      <div class="twin">
+        <app-body-canvas
+          #twin
+          [primary]="exercise.regions"
+          [yaw]="0"
+          label="Figure copying your movement"
+        ></app-body-canvas>
+      </div>
+      <div class="readout">
+        <span class="count" [style.font-stretch]="stretch">{{ frame?.reps ?? 0 }}</span>
+        <span class="label">{{ exercise.name }}{{ exercise.hold ? ', seconds' : '' }}</span>
+      </div>
+      <div class="depth" aria-hidden="true">
+        <span [style.transform]="'scaleY(' + (frame?.depth ?? 0) + ')'"></span>
+      </div>
+      <p class="cue" [class.good]="frame?.good && frame?.tracked" role="status">
+        {{ frame?.cue || exercise.setup }}
+      </p>
+      <div class="controls">
+        <button
+          type="button"
+          class="btn btn-icon"
+          (click)="toggleVoice()"
+          [attr.aria-label]="voice ? 'Turn voice off' : 'Turn voice on'"
+        >
+          <app-icon [name]="voice ? 'sound' : 'mute'"></app-icon>
+        </button>
+        <button type="button" class="btn btn-primary" (click)="finish()">
+          <app-icon name="stop"></app-icon> Finish set
+        </button>
+      </div>
+    </ng-container>
+  </section>
+</div>

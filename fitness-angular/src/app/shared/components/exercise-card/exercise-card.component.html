@@ -1,18 +1,8 @@
 <a class="exercise-card" [routerLink]="['/exercise', exercise.id]">
-  <img
-    [src]="exercise.gifUrl"
-    [alt]="exercise.name"
-    class="exercise-img"
-    loading="lazy"
-    decoding="async"
-    #imgEl
-    (error)="imgEl.src='assets/icons/gym.png'"
-  />
-  <div class="card-body">
-    <div class="tags">
-      <span class="tag body-part">{{ exercise.bodyPart }}</span>
-      <span class="tag target">{{ exercise.target }}</span>
-    </div>
-    <h3 class="exercise-name">{{ exercise.name }}</h3>
-  </div>
+  <span class="plate"><app-exercise-figure [exercise]="exercise"></app-exercise-figure></span>
+  <span class="name">{{ exercise.name }}</span>
+  <span class="meta">
+    <span class="muscle">{{ muscle }}</span>
+    <span>{{ exercise.equipment }}</span>
+  </span>
 </a>

@@ -1,37 +1,71 @@
-<section class="search-section">
-  <h2 class="section-title">
-    Awesome Exercises You <br /> Should Know
-  </h2>
+<h2>Find your exercise</h2>
 
-  <div class="search-bar">
-    <mat-form-field appearance="outline" class="search-field">
-      <mat-label>Search Exercises</mat-label>
-      <mat-icon matPrefix>search</mat-icon>
-      <input
-        matInput
-        [formControl]="searchControl"
-        (keydown)="onKeyDown($event)"
-        placeholder="e.g. push up, chest, barbell"
-        type="search"
-        autocomplete="off"
-      />
-    </mat-form-field>
-    <button mat-raised-button color="warn" class="search-btn" (click)="search()">
-      Search
+<form class="search" role="search" (submit)="$event.preventDefault(); search()">
+  <div class="box">
+    <input
+      class="field"
+      type="search"
+      [formControl]="searchControl"
+      aria-label="Search exercises"
+      placeholder="Try “glutes at home” or “fix my posture”"
+      autocomplete="off"
+      enterkeyhint="search"
+    />
+    <button
+      *ngIf="canListen"
+      type="button"
+      class="btn btn-icon voice"
+      [class.listening]="listening"
+      [attr.aria-pressed]="listening"
+      [attr.aria-label]="listening ? 'Stop listening' : 'Search by voice'"
+      (click)="toggleVoice()"
+    >
+      <app-icon name="mic"></app-icon>
+    </button>
+  </div>
+  <button type="submit" class="btn btn-primary">Search</button>
+</form>
+<p class="voice-message" role="status">{{ listening ? 'Listening…' : voiceMessage }}</p>
+
+<ng-container *ngIf="exerciseService.query$ | async as query">
+  <div class="chips" role="group" aria-label="Area of the body">
+    <button
+      *ngFor="let part of bodyParts"
+      type="button"
+      class="chip"
+      [attr.aria-pressed]="areaOf(query) === part"
+      (click)="selectPart(part, query)"
+    >
+      {{ part.label }}
     </button>
   </div>
 
-  <div
-    class="body-parts-scroll"
-    role="group"
-    aria-label="Filter exercises by body part"
-    *ngIf="(exerciseService.bodyParts$ | async)?.length"
-  >
-    <app-body-part-card
-      *ngFor="let part of (exerciseService.bodyParts$ | async)"
-      [bodyPart]="part"
-      [selected]="(exerciseService.selectedBodyPart$ | async) === part"
-      (bodyPartSelected)="selectBodyPart($event)"
-    ></app-body-part-card>
+  <ng-container *ngIf="areaOf(query) as area">
+    <div class="chips muscles" role="group" [attr.aria-label]="'Muscles: ' + area.label" *ngIf="area.targets.length > 1">
+      <button
+        *ngFor="let target of area.targets"
+        type="button"
+        class="chip rise"
+        [attr.aria-pressed]="query.target === target"
+        (click)="selectMuscle(target, area, query)"
+      >
+        {{ muscleLabel(target) }}
+      </button>
+    </div>
+  </ng-container>
+
+  <div class="chips equipment" role="group" aria-label="Equipment">
+    <button
+      *ngFor="let item of equipmentShown(query); trackBy: trackById"
+      type="button"
+      class="chip"
+      [attr.aria-pressed]="query.equipment === item.id"
+      (click)="selectEquipment(item.id, query)"
+    >
+      {{ item.label }}
+    </button>
+    <button type="button" class="chip" [attr.aria-expanded]="allEquipment" (click)="allEquipment = !allEquipment">
+      <app-icon [name]="allEquipment ? 'up' : 'plus'"></app-icon> {{ allEquipment ? 'Less equipment' : 'More equipment' }}
+    </button>
   </div>
-</section>
+</ng-container>

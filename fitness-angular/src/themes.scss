@@ -1,0 +1,155 @@
+// --- Themes -------------------------------------------------------------------
+// The accent always means "this is working": an active muscle, a selected
+// filter, the main action. The --figure colours are read by the WebGL renderer,
+// so they must be six-digit hex. --live is the accent on top of camera video.
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+  --primary: #c2183f;
+  --primary-hover: #a01232;
+  --primary-text: #b01438;
+  --on-primary: #ffffff;
+  --text-color: #15181d;
+  --text-secondary: #4a535e;
+  --surface-color: #e6eaef;
+  --card-bg: #f3f5f8;
+  --border-color: #c3cbd4;
+  --good: #0f6b5c;
+  --live: #ff6b8b;
+
+  --figure: #f8f9fb;
+  --figure-shade: #8a95a1;
+  --figure-line: #35404b;
+  --figure-gear: #495765;
+  --figure-muscle: #d81e4a;
+  --figure-muscle-line: #5e0519;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --primary: #ff5470;
+  --primary-hover: #ff7389;
+  --primary-text: #ff7188;
+  --on-primary: #22040a;
+  --text-color: #eef1f6;
+  --text-secondary: #a3acb9;
+  --surface-color: #0f1217;
+  --card-bg: #191e26;
+  --border-color: #303844;
+  --good: #52cfae;
+  --live: #ff6b8b;
+
+  --figure: #d6dde6;
+  --figure-shade: #333d4a;
+  --figure-line: #0d1116;
+  --figure-gear: #627083;
+  --figure-muscle: #e62e4e;
+  --figure-muscle-line: #4f0715;
+}
+
+[data-theme='beige'] {
+  color-scheme: light;
+  --primary: #0d6b5f;
+  --primary-hover: #09554b;
+  --primary-text: #0b5f54;
+  --on-primary: #ffffff;
+  --text-color: #2a2418;
+  --text-secondary: #5c523e;
+  --surface-color: #efe6d4;
+  --card-bg: #f8f1e3;
+  --border-color: #d2c5aa;
+  --good: #4a5f14;
+  --live: #3fd0ba;
+
+  --figure: #fbf6ea;
+  --figure-shade: #a3947a;
+  --figure-line: #4a3f2c;
+  --figure-gear: #6b5f4a;
+  --figure-muscle: #0e8a78;
+  --figure-muscle-line: #063a33;
+}
+
+[data-theme='brown'] {
+  color-scheme: dark;
+  --primary: #ff9a70;
+  --primary-hover: #ffb08c;
+  --primary-text: #ffa57e;
+  --on-primary: #2a0f04;
+  --text-color: #f5e9dd;
+  --text-secondary: #c4ab96;
+  --surface-color: #1f1510;
+  --card-bg: #2b1e17;
+  --border-color: #493529;
+  --good: #a8c66c;
+  --live: #ff9a70;
+
+  --figure: #a88a70;
+  --figure-shade: #57422f;
+  --figure-line: #1a100a;
+  --figure-gear: #7d6654;
+  --figure-muscle: #ff8a4c;
+  --figure-muscle-line: #4d1a05;
+}
+
+[data-theme='nordic'] {
+  color-scheme: dark;
+  --primary: #5fe3b0;
+  --primary-hover: #86ecc5;
+  --primary-text: #6fe6b8;
+  --on-primary: #03251a;
+  --text-color: #e7f1f6;
+  --text-secondary: #9db4c2;
+  --surface-color: #0c1a26;
+  --card-bg: #142635;
+  --border-color: #29404f;
+  --good: #8fc7ff;
+  --live: #5fe3b0;
+
+  --figure: #86a3b5;
+  --figure-shade: #38525f;
+  --figure-line: #08131c;
+  --figure-gear: #5a7688;
+  --figure-muscle: #4be8a8;
+  --figure-muscle-line: #04402c;
+}
+
+[data-theme='contrast'] {
+  color-scheme: dark;
+  --primary: #ffe100;
+  --primary-hover: #fff07a;
+  --primary-text: #ffe100;
+  --on-primary: #000000;
+  --text-color: #ffffff;
+  --text-secondary: #e2e2e2;
+  --surface-color: #000000;
+  --card-bg: #101010;
+  --border-color: #8c8c8c;
+  --good: #5cff9d;
+  --live: #ffe100;
+
+  --figure: #b4b4b4;
+  --figure-shade: #5a5a5a;
+  --figure-line: #000000;
+  --figure-gear: #d0d0d0;
+  --figure-muscle: #ffe100;
+  --figure-muscle-line: #4a3f00;
+}
+
+// A new theme spreads from the button that chose it, so the pages cross-fade
+// is off and nothing else may animate meanwhile.
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-new(root) {
+  z-index: 1;
+}
+
+.theme-wipe,
+.theme-wipe *,
+.theme-wipe *::before,
+.theme-wipe *::after {
+  transition: none !important;
+}

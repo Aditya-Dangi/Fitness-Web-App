@@ -1,0 +1,189 @@
+<div class="container page">
+  <div class="content">
+    <h1>Plan your week</h1>
+
+    <form (submit)="$event.preventDefault(); create()">
+      <label for="goal">What do you want from training?</label>
+      <textarea
+        id="goal"
+        class="field"
+        rows="2"
+        maxlength="400"
+        [formControl]="goal"
+        placeholder="For example: build muscle, bigger shoulders, but my lower back gets sore"
+      ></textarea>
+
+      <div class="options">
+        <fieldset>
+          <legend>Days a week</legend>
+          <div class="chips">
+            <button
+              *ngFor="let option of dayOptions"
+              type="button"
+              class="chip"
+              [attr.aria-pressed]="days === option"
+              (click)="days = option"
+            >
+              {{ option }}
+            </button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Minutes a session</legend>
+          <div class="chips">
+            <button
+              *ngFor="let option of minuteOptions"
+              type="button"
+              class="chip"
+              [attr.aria-pressed]="minutes === option"
+              (click)="minutes = option"
+            >
+              {{ option }}
+            </button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Equipment you have</legend>
+          <div class="chips">
+            <button type="button" class="chip" [attr.aria-pressed]="fullGym" (click)="toggleGym()">Full gym</button>
+            <button
+              *ngFor="let option of gearOptions"
+              type="button"
+              class="chip"
+              [attr.aria-pressed]="gear.has(option.id)"
+              (click)="toggleGear(option.id)"
+            >
+              {{ option.label }}
+            </button>
+          </div>
+        </fieldset>
+      </div>
+
+      <button type="submit" class="btn btn-primary create" [disabled]="working">
+        {{ working ? 'Writing your plan…' : (planService.plan$ | async) ? 'Make a new plan' : 'Make my plan' }}
+      </button>
+    </form>
+
+    <section
+      id="plan"
+      class="plan"
+      tabindex="-1"
+      aria-labelledby="plan-title"
+      [class.stale]="working"
+      *ngIf="planService.plan$ | async as plan"
+    >
+      <h2 id="plan-title">{{ plan.title }}</h2>
+      <p class="lead">{{ plan.note }}</p>
+
+      <div class="chips days" role="group" aria-label="Training days">
+        <button
+          *ngFor="let day of plan.days; let i = index"
+          type="button"
+          class="chip"
+          [attr.aria-pressed]="i === selectedDay"
+          (click)="selectDay(i, plan)"
+        >
+          {{ day.name }}
+        </button>
+      </div>
+
+      <ng-container *ngIf="plan.days[selectedDay] as day">
+        <p class="progress" role="status">{{ doneCount(day) }} of {{ day.exercises.length }} done</p>
+        <ul (mouseleave)="showDay(day)">
+          <li
+            *ngFor="let exercise of day.exercises; let j = index; trackBy: trackByIndex"
+            [class.done]="exercise.done"
+            (mouseenter)="showExercise(exercise)"
+            (focusin)="showExercise(exercise)"
+          >
+            <button
+              type="button"
+              class="tick"
+              role="checkbox"
+              [attr.aria-checked]="!!exercise.done"
+              [attr.aria-label]="nameOf(exercise) + ' done'"
+              (click)="planService.toggleDone(selectedDay, j)"
+            >
+              <app-icon name="check"></app-icon>
+            </button>
+            <div class="what">
+              <a [routerLink]="['/exercise', exercise.id]">{{ nameOf(exercise) }}</a>
+              <span>{{ exercise.cue }}</span>
+            </div>
+            <span class="dose">{{ exercise.sets }} × {{ exercise.reps }}</span>
+            <button type="button" class="btn rest" (click)="startRest(exercise.restSeconds)">
+              Rest {{ clock(exercise.restSeconds) }}
+            </button>
+            <div class="edit">
+              <button
+                type="button"
+                class="btn btn-icon"
+                [attr.aria-label]="'Swap ' + nameOf(exercise)"
+                [attr.aria-expanded]="picking === j"
+                title="Swap"
+                (click)="startSwap(j, day, plan)"
+              >
+                <app-icon name="swap"></app-icon>
+              </button>
+              <button
+                type="button"
+                class="btn btn-icon"
+                [attr.aria-label]="'Remove ' + nameOf(exercise)"
+                title="Remove"
+                [disabled]="day.exercises.length === 1"
+                (click)="remove(j)"
+              >
+                <app-icon name="close"></app-icon>
+              </button>
+            </div>
+            <app-exercise-picker
+              *ngIf="picking === j"
+              class="picker"
+              inputId="plan-pick"
+              [label]="'Swap ' + nameOf(exercise) + ' for'"
+              [suggestions]="suggestions"
+              (pick)="pick($event, day)"
+            ></app-exercise-picker>
+          </li>
+        </ul>
+        <app-exercise-picker
+          *ngIf="picking === 'new'; else addButton"
+          inputId="plan-pick"
+          label="Add any exercise to this day"
+          (pick)="pick($event, day)"
+        ></app-exercise-picker>
+        <ng-template #addButton>
+          <button type="button" class="btn" (click)="startAdding()">
+            <app-icon name="plus"></app-icon> Add an exercise
+          </button>
+        </ng-template>
+      </ng-container>
+
+      <a class="btn btn-primary to-month" routerLink="/schedule" [queryParams]="{ fill: 'plan' }">
+        <app-icon name="calendar"></app-icon> Put it on my calendar
+      </a>
+
+      <p class="source">
+        {{ plan.source === 'claude' ? 'Written by Claude for your goal.' : 'Made by the built-in planner.' }}
+        Saved in this browser.
+        <button type="button" (click)="planService.clear()">Delete plan</button>
+      </p>
+    </section>
+  </div>
+
+  <aside class="figure" aria-label="Muscles trained">
+    <app-body-canvas
+      [primary]="regions"
+      [move]="move"
+      [load]="load"
+      [yaw]="yaw"
+      label="Figure showing the muscles this day trains"
+    ></app-body-canvas>
+  </aside>
+</div>
+
+<div class="timer" role="timer" *ngIf="restLeft > 0">
+  <span class="bar" [style.transform]="'scaleX(' + restLeft / restTotal + ')'"></span>
+  <strong>{{ clock(restLeft) }}</strong>
+  <button type="button" class="btn" (click)="skipRest()">Skip rest</button>
+</div>

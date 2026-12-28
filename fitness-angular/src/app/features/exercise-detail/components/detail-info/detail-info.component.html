@@ -1,31 +1,78 @@
-<section class="detail-info">
-  <div class="gif-wrapper">
-    <img
-      [src]="exercise.gifUrl"
-      [alt]="exercise.name"
-      class="exercise-gif"
-      fetchpriority="high"
-      #gifEl
-      (error)="gifEl.src='assets/icons/gym.png'"
-    />
-  </div>
+<article class="detail">
+  <div class="main">
+    <a routerLink="/" [queryParams]="{ muscle: exercise.target }" fragment="exercises" class="back">
+      <app-icon name="back"></app-icon> {{ muscleLabel(exercise.target) }} exercises
+    </a>
+    <h1 class="rise">{{ exercise.name }}</h1>
 
-  <div class="info-content">
-    <h1 class="exercise-name">{{ exercise.name }}</h1>
-    <p class="exercise-description">
-      Exercises keep you strong.
-      <span class="capitalize">{{ exercise.name }}</span> is one of the best
-      exercises to target your <strong>{{ exercise.target }}</strong>.
-      It will help you improve your mood and gain energy.
-    </p>
-
-    <div class="detail-chips">
-      <div class="chip" *ngFor="let detail of details">
-        <div class="chip-icon-wrap">
-          <img [src]="detail.icon" [alt]="detail.label" loading="lazy" decoding="async" />
+    <div class="demo">
+      <app-video-player *ngIf="exercise.videos[0] as video; else noVideo" [video]="video"></app-video-player>
+      <ng-template #noVideo>
+        <div class="find">
+          <p>
+            {{
+              move === 'idle'
+                ? 'The figure lights up the muscles at work, but cannot perform this one. Watch it on YouTube or follow the steps.'
+                : 'No video has been checked for this exercise yet. Follow the figure and the steps, or look for one.'
+            }}
+          </p>
+          <a class="btn" [href]="videoSearch" target="_blank" rel="noopener">
+            <app-icon name="play"></app-icon> Find it on YouTube
+          </a>
         </div>
-        <span class="chip-value">{{ detail.value }}</span>
-      </div>
+      </ng-template>
+      <dl>
+        <div>
+          <dt>Works</dt>
+          <dd class="hot">{{ muscleLabel(exercise.target) }}</dd>
+        </div>
+        <div *ngIf="secondary.length">
+          <dt>Also uses</dt>
+          <dd><ng-container *ngFor="let region of secondary; let last = last">{{ muscleLabel(region) }}{{ last ? '' : ', ' }}</ng-container></dd>
+        </div>
+        <div>
+          <dt>Equipment</dt>
+          <dd>{{ exercise.equipment }}</dd>
+        </div>
+        <div *ngIf="exercise.level">
+          <dt>Level</dt>
+          <dd>{{ exercise.level }}</dd>
+        </div>
+      </dl>
+    </div>
+    <div class="actions">
+      <a *ngIf="coachId" routerLink="/coach" [queryParams]="{ exercise: coachId }" class="btn btn-primary">
+        <app-icon name="camera"></app-icon> Check my form
+      </a>
+      <a routerLink="/schedule" [queryParams]="{ add: exercise.id }" class="btn" [class.btn-primary]="!coachId">
+        <app-icon name="calendar"></app-icon> Add to my schedule
+      </a>
     </div>
   </div>
-</section>
+
+  <aside class="figure" aria-label="Muscles worked">
+    <app-body-canvas
+      [primary]="primary"
+      [secondary]="secondary"
+      [move]="move"
+      [load]="load"
+      [yaw]="null"
+      [label]="move === 'idle' ? 'Figure showing the muscles worked' : 'Figure performing: ' + exercise.name"
+    ></app-body-canvas>
+  </aside>
+
+  <section class="steps" *ngIf="exercise.steps.length" aria-labelledby="steps-title">
+    <div class="steps-head">
+      <h2 id="steps-title">How to do it</h2>
+      <button *ngIf="canSpeak" type="button" class="btn" (click)="toggleGuide()">
+        <app-icon [name]="speaking === null ? 'sound' : 'stop'"></app-icon>
+        {{ speaking === null ? 'Read it to me' : 'Stop reading' }}
+      </button>
+    </div>
+    <ol [class.reading]="speaking !== null">
+      <li *ngFor="let step of exercise.steps; let i = index" [class.current]="speaking === i">
+        {{ step }}
+      </li>
+    </ol>
+  </section>
+</article>

@@ -1,3 +1,72 @@
-.home-page {
-  padding-bottom: 40px;
+.stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  column-gap: var(--space-7);
+}
+
+.hero {
+  grid-area: 1 / 1;
+}
+
+.explorer {
+  scroll-margin-top: calc(var(--header-height) + 16px);
+  grid-area: 2 / 1;
+  min-width: 0;
+  padding-top: var(--space-6);
+}
+
+// The figure stays beside the results, so every choice shows on the body.
+.figure {
+  grid-area: 1 / 2 / span 2;
+  position: sticky;
+  top: var(--header-height);
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - var(--header-height));
+  height: calc(100svh - var(--header-height));
+  padding-block: var(--space-4) var(--space-5);
+
+  app-body-canvas {
+    flex: 1;
+    min-height: 0;
+  }
+}
+
+.caption {
+  display: flex;
+  flex-direction: column;
+  max-width: none;
+  text-align: center;
+  line-height: 1.35;
+
+  strong {
+    overflow: hidden;
+    font-size: 1.125rem;
+    font-weight: 680;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+    &::first-letter {
+      text-transform: uppercase;
+    }
+  }
+
+  span {
+    color: var(--text-secondary);
+    font-size: 0.9375rem;
+  }
+}
+
+@media (max-width: 860px) {
+  .stage {
+    display: block;
+  }
+
+  .figure {
+    position: relative;
+    top: 0;
+    height: min(74svh, 640px);
+    padding-top: 0;
+  }
 }

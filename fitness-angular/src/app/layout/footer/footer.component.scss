@@ -1,21 +1,39 @@
+:host {
+  display: block;
+  margin-top: var(--section);
+  border-top: 1px solid var(--border-color);
+}
+
 .footer {
-  background: var(--footer-bg);
-  padding: 40px;
-  text-align: center;
-  margin-top: 80px;
-  transition: background 0.3s ease;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-5) var(--space-8);
+  padding-block: var(--space-7);
+}
 
-  .footer-brand {
-    font-size: 3rem;
-    font-weight: 800;
-    color: var(--primary);
-    letter-spacing: 6px;
-    margin: 0 0 10px;
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-5);
+
+  a {
+    color: var(--text-color);
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover {
+      color: var(--primary-text);
+    }
   }
+}
 
-  .footer-copy {
-    color: var(--text-secondary);
-    font-size: 0.95rem;
-    margin: 0;
+.copy {
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+
+  a {
+    color: var(--text-color);
   }
 }

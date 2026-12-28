@@ -1,0 +1,137 @@
+<section class="editor" aria-labelledby="day-title">
+  <h2 id="day-title">{{ title }}</h2>
+
+  <ng-container *ngIf="workout; else empty">
+    <div class="head">
+      <label class="name">
+        <span>Workout</span>
+        <input class="field" maxlength="60" [value]="workout.name" #name (change)="edit({ name: name.value.trim() || 'Workout' })" />
+      </label>
+      <label>
+        <span>Starts at</span>
+        <input class="field" type="time" required [value]="workout.time" #time (change)="time.value && edit({ time: time.value })" />
+      </label>
+    </div>
+
+    <p class="about" *ngIf="workout.exercises.length; else noExercises">
+      {{ workout.exercises.length }} {{ workout.exercises.length === 1 ? 'exercise' : 'exercises' }}, about
+      {{ minutesOf(workout) }} minutes
+    </p>
+    <ng-template #noExercises><p class="about">Add your first exercise below.</p></ng-template>
+
+    <ul class="exercises">
+      <li *ngFor="let planned of workout.exercises; let i = index; trackBy: trackByIndex" [class.done]="planned.done">
+        <app-exercise-figure *ngIf="find(planned) as exercise" [exercise]="exercise"></app-exercise-figure>
+        <div class="body">
+          <a [routerLink]="['/exercise', planned.id]">{{ find(planned)?.name ?? planned.id }}</a>
+          <div class="dose">
+            <input
+              type="number"
+              min="1"
+              max="20"
+              inputmode="numeric"
+              [value]="planned.sets"
+              #sets
+              (change)="setSets(i, sets)"
+              [attr.aria-label]="'Sets of ' + (find(planned)?.name ?? planned.id)"
+            />
+            <span aria-hidden="true">×</span>
+            <input
+              class="reps"
+              maxlength="14"
+              [value]="planned.reps"
+              #reps
+              (change)="setReps(i, reps)"
+              [attr.aria-label]="'Reps of ' + (find(planned)?.name ?? planned.id)"
+            />
+            <label>
+              rest
+              <select #rest (change)="editExercise(i, { restSeconds: +rest.value })">
+                <option *ngFor="let seconds of rests" [value]="seconds" [selected]="seconds === planned.restSeconds">
+                  {{ seconds }} s
+                </option>
+                <option *ngIf="!rests.includes(planned.restSeconds)" [value]="planned.restSeconds" selected>
+                  {{ planned.restSeconds }} s
+                </option>
+              </select>
+            </label>
+          </div>
+          <div class="order">
+            <button type="button" [disabled]="i === 0" (click)="shift(i, -1)" aria-label="Move up">
+              <app-icon name="up"></app-icon>
+            </button>
+            <button
+              type="button"
+              [disabled]="i === workout.exercises.length - 1"
+              (click)="shift(i, 1)"
+              aria-label="Move down"
+            >
+              <app-icon name="down"></app-icon>
+            </button>
+            <button type="button" (click)="removeExercise(i)" [attr.aria-label]="'Remove ' + (find(planned)?.name ?? planned.id)">
+              <app-icon name="close"></app-icon>
+            </button>
+          </div>
+        </div>
+        <button
+          type="button"
+          class="tick"
+          role="checkbox"
+          [attr.aria-checked]="!!planned.done"
+          [attr.aria-label]="(find(planned)?.name ?? planned.id) + ' done'"
+          (click)="editExercise(i, { done: !planned.done })"
+        >
+          <app-icon name="check"></app-icon>
+        </button>
+      </li>
+    </ul>
+
+    <app-exercise-picker class="add" (pick)="add($event)"></app-exercise-picker>
+
+    <label class="note">
+      <span>Note</span>
+      <textarea class="field" rows="2" maxlength="300" [value]="workout.note" #note (change)="edit({ note: note.value.trim() })"></textarea>
+    </label>
+
+    <button type="button" class="btn btn-primary finish" *ngIf="workout.exercises.length" (click)="finishAll()">
+      <app-icon name="check"></app-icon> {{ isDone(workout) ? 'Mark as not done' : 'Mark workout done' }}
+    </button>
+
+    <div class="reuse">
+      <label for="target-day">Use this workout on another day</label>
+      <div class="send">
+        <input id="target-day" class="field" type="date" [value]="target" #date (input)="target = date.value" />
+        <button type="button" class="btn" [disabled]="!target || target === day" (click)="send('copy')">Copy</button>
+        <button type="button" class="btn" [disabled]="!target || target === day" (click)="send('move')">Move</button>
+      </div>
+      <button type="button" class="btn" *ngIf="canRepeat" (click)="scheduleService.repeatWeekly(day)">
+        Repeat every {{ weekday }} this month
+      </button>
+      <button type="button" class="btn remove" (click)="scheduleService.remove(day)">Remove this workout</button>
+    </div>
+  </ng-container>
+
+  <ng-template #empty>
+    <p class="about">Rest day. Pick a workout to start from; you can change everything in it.</p>
+    <div class="chips" role="group" aria-label="Where you train">
+      <button
+        *ngFor="let item of places"
+        type="button"
+        class="chip"
+        [attr.aria-pressed]="item.id === place"
+        (click)="setPlace(item.id)"
+      >
+        {{ item.label }}
+      </button>
+    </div>
+    <ul class="starters">
+      <li *ngFor="let starter of starters">
+        <button type="button" (click)="start(starter)">
+          <strong>{{ starter.name }}</strong>
+          <span>{{ starter.exercises.length }} exercises, {{ minutesOf(starter) }} min</span>
+        </button>
+      </li>
+    </ul>
+    <button type="button" class="btn" (click)="startEmpty()"><app-icon name="plus"></app-icon> Build my own</button>
+  </ng-template>
+</section>
